@@ -1,4 +1,4 @@
-# Knowledge Graph‑Propagated Sentiment for Multi‑Horizon ETF Prediction
+# Knowledge Graph-Propagated Sentiment for Multi-Horizon ETF Prediction: A Constraint Aware Pipeline Using Quantized Language Models and Forward-Only Preprocessing 
 
 ## Project Overview
 This repository implements a full end‑to‑end pipeline for forecasting ETF prices using a combination of:
@@ -17,8 +17,8 @@ All hyper‑parameters, data paths, and experiment settings are stored in the `c
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/WasdexeLee/Y3S1-FYP.git
-cd Y3S1-FYP
+git clone https://github.com/WasdexeLee/FYP
+cd FYP
 
 # 2. (Optional) Create a virtual environment
 python -m venv venv
