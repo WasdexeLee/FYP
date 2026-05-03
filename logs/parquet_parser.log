@@ -1,0 +1,48 @@
+2026-03-12 08:32:40,939 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 08:32:40,939 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/yahoo_finance_felixdrinkall.000.parquet
+2026-03-12 08:32:40,939 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/yahoo_finance_felixdrinkall.000.parquet to /workspace/FYP Short/data/raw/news/2017-2023
+2026-03-12 08:32:42,881 - parquet_parser - INFO - Successfully parsed 70286 rows from parquet to JSON
+2026-03-12 08:32:42,882 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/2017-2023
+2026-03-12 08:34:48,010 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 08:34:48,016 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.002.parquet
+2026-03-12 08:34:48,016 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.002.parquet to /workspace/FYP Short/data/raw/news/s.jsonl
+2026-03-12 08:34:50,571 - parquet_parser - INFO - Successfully parsed 500000 rows from parquet to JSON
+2026-03-12 08:34:50,576 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/s.jsonl
+2026-03-12 08:35:10,996 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 08:35:10,996 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.003.parquet
+2026-03-12 08:35:10,996 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.003.parquet to /workspace/FYP Short/data/raw/news/3s.jsonl
+2026-03-12 08:35:13,812 - parquet_parser - INFO - Successfully parsed 500000 rows from parquet to JSON
+2026-03-12 08:35:13,818 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/3s.jsonl
+2026-03-12 08:39:06,810 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 08:39:06,811 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.004.parquet
+2026-03-12 08:39:06,811 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.004.parquet to /workspace/FYP Short/data/raw/news/d3s.jsonl
+2026-03-12 08:39:07,884 - parquet_parser - INFO - Successfully parsed 175632 rows from parquet to JSON
+2026-03-12 08:39:07,887 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/d3s.jsonl
+2026-03-12 09:08:31,800 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 09:08:31,800 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.004.parquet
+2026-03-12 09:08:31,801 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.004.parquet to /workspace/FYP Short/data/raw/news/d3s.jsonl
+2026-03-12 09:09:53,564 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 09:09:53,565 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.004.parquet
+2026-03-12 09:09:53,565 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.004.parquet to /workspace/FYP Short/data/raw/news/d3s.jsonl
+2026-03-12 09:09:55,654 - parquet_parser - INFO - Successfully parsed 164439 rows from parquet to JSON
+2026-03-12 09:09:55,658 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/d3s.jsonl
+2026-03-12 09:11:17,505 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 09:11:17,506 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.003.parquet
+2026-03-12 09:11:17,506 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.003.parquet to /workspace/FYP Short/data/raw/news/d3s.jsonl
+2026-03-12 09:11:23,285 - parquet_parser - INFO - Successfully parsed 464251 rows from parquet to JSON
+2026-03-12 09:11:23,290 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/d3s.jsonl
+2026-03-12 09:11:31,319 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 09:11:31,319 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.002.parquet
+2026-03-12 09:11:31,319 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.002.parquet to /workspace/FYP Short/data/raw/news/d33s.jsonl
+2026-03-12 09:11:38,013 - parquet_parser - INFO - Successfully parsed 455983 rows from parquet to JSON
+2026-03-12 09:11:38,026 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/d33s.jsonl
+2026-03-12 09:32:46,226 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 09:32:46,226 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.002.parquet
+2026-03-12 09:32:46,226 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.002.parquet to /workspace/FYP Short/data/raw/news/s.jsonl
+2026-03-12 09:32:51,461 - parquet_parser - INFO - Successfully parsed 455983 rows from parquet to JSON
+2026-03-12 09:32:51,466 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/s.jsonl
+2026-03-12 09:33:01,874 - parquet_parser - INFO - Starting parquet parsing pipeline
+2026-03-12 09:33:01,875 - parquet_parser - INFO - Starting parquet parsing for file: /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.003.parquet
+2026-03-12 09:33:01,875 - parquet_parser - INFO - Parsing parquet file from /workspace/FYP Short/data/raw/news/nyt_articles_2000_present.003.parquet to /workspace/FYP Short/data/raw/news/ass.jsonl
+2026-03-12 09:33:08,668 - parquet_parser - INFO - Successfully parsed 464251 rows from parquet to JSON
+2026-03-12 09:33:08,673 - parquet_parser - INFO - Parquet parsing pipeline completed. Output saved to: /workspace/FYP Short/data/raw/news/ass.jsonl

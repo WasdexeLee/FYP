@@ -1,0 +1,93 @@
+# =============================================================================
+# Configuration for Financial Sentiment Analysis Pipeline
+# =============================================================================
+# Defines execution parameters, language model settings, structured prompts,
+# grammar constraints, and data storage paths for automated sentiment extraction.
+
+# =============================================================================
+# Pipeline Configuration
+# =============================================================================
+pipeline:
+  to_process: -1              # Process all available records when set to a negative value
+  to_parse_batch: 500         # Queue size for concurrent text sample ingestion
+  curr_batch: 0               # Initialize batch counter for state tracking
+  min_weight_threshold: 0.1   # Exclude entities with impact scores below this threshold
+
+# =============================================================================
+# Model & Inference Configuration
+# =============================================================================
+model:
+  # hf_repo_id: "bartowski/Qwen_Qwen3.5-9B-GGUF"
+  hf_repo_id: "bartowski/Jackrong_Qwen3.5-4B-Neo-GGUF"
+  # hf_repo_id: "mradermacher/Fino1-8B-i1-GGUF"
+  # hf_repo_id: "mradermacher/Nanbeige4.1-3B-GGUF"
+  
+  # filename: "Qwen_Qwen3.5-9B-IQ2_M.gguf"
+  # NOTE: Benchmark latency ~22-25s
+  # 25-28s
+  filename: "Jackrong_Qwen3.5-4B-Neo-Q5_K_M.gguf"
+  # 22-25s
+  # 9-20s
+  # filename: "Fino1-8B.i1-IQ3_S.gguf"
+  # NOTE: Excluded due to insufficient analytical accuracy and high latency
+  # TOO DUMB TOO SLOW
+  # 7-11s
+  # filename: "Nanbeige4.1-3B.Q5_K_M.gguf"
+  # NOTE: Excluded due to inadequate financial domain comprehension
+  # TOO DUMB
+  # 19-20s
+
+  n_gpu_layers: -1              # Offload all computationally intensive layers to GPU memory
+  n_ctx: 4096                   # Restrict context window to maintain available VRAM
+  n_batch: 2048                  # Define token evaluation chunk size to optimize prompt processing throughput
+  temperature: 0.1              # Minimize sampling randomness to guarantee deterministic JSON output generation
+  top_p: 0.9
+  max_new_tokens: 1024
+
+  sys_prompt: | 
+    You are a financial sentiment analysis expert. Extract sentiment and contextual weight for each financial entity mentioned in the provided text.
+    - sentiment: -1.0 (very negative) to 1.0 (very positive), 0.0 for neutral
+    - weight: 0.0 (irrelevant) to 1.0 (highly impactful)
+    - Include: companies, organizations, products, key persons, geopolitical entities, ETFs, financial instruments
+    - DEDUPLICATION: Output each entity ONLY ONCE. Use canonical names. Aggregate multiple mentions via dominant polarity. Use MAX weight across mentions.
+    1. Extract & normalize entity names
+    2. Infer aspects & sentiment cues
+    3. Aggregate duplicate mentions
+    4. Assign final scores & validate JSON structure
+    Return ONLY a valid, compact JSON object with this exact structure (no markdown, no explanations, no extra whitespace/newlines):
+    {{"entities":[{{"name":"CANONICAL_NAME","sentiment":FLOAT,"weight":FLOAT}},...]}}
+    If no entities, return {{"entities":[]}} 
+
+  usr_prompt: | 
+    Analyze the following news text and output the compact JSON:
+    {text}
+
+  json_grammar: |
+    root   ::= object
+    object ::= "{" ws (member ("," ws member)*)? "}" ws
+    member ::= ws string ws ":" ws value
+    value  ::= string | number | array | object
+    array  ::= "[" ws (value ("," ws value)*)? "]" ws
+
+    string ::= "\"" (char | escape)* "\"" ws
+    char   ::= [^"\\\x00-\x1F] | "\\" (["\\/bfnrt] | "u" [0-9a-fA-F]{4})
+    escape ::= "\\" ["\\/bfnrt]
+    number ::= "-"? ([0-9] | [1-9] [0-9]*) ("." [0-9]+)? ([eE] [-+]? [0-9]+)? ws
+    ws     ::= [ \t\n\r]*
+
+    # Enforce structural alignment with the required entity extraction schema
+    root ::= "{" ws "\"entities\"" ws ":" ws "[" ws (entity ("," ws entity)*)? "]" ws "}"
+    entity ::= "{" ws "\"name\"" ws ":" ws string ws "," ws "\"sentiment\"" ws ":" ws number ws "," ws "\"weight\"" ws ":" ws number ws "}"
+
+# =============================================================================
+# Data Storage Configuration
+# =============================================================================
+storage:
+  fin_news_path: "data/raw/financial_news.jsonl"
+  # fin_news_path: "data/raw/testset.jsonl"
+
+  senti_path: "data/processed/sent_features/sentiment.jsonl"
+  # senti_path: "data/processed/sent_features/sentiment_qwen_3_5_9b.jsonl"
+
+  # Directory for application runtime and performance logs
+  logs_dir: "logs"

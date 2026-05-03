@@ -1,0 +1,337 @@
+2026-04-09 15:05:32,494 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-09 15:05:32,495 - __main__ - INFO - Mode: NER Processing
+2026-04-09 17:13:49,398 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-09 17:13:49,398 - __main__ - INFO - Mode: NER Processing
+2026-04-10 00:55:57,003 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 00:55:57,003 - __main__ - INFO - Mode: NER Processing
+2026-04-10 03:11:15,289 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 03:11:15,289 - __main__ - INFO - Mode: NER Processing
+2026-04-10 03:12:57,305 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 03:12:57,305 - __main__ - INFO - Mode: NER Processing
+2026-04-10 04:28:36,545 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 04:28:36,545 - __main__ - INFO - Mode: NER Processing
+2026-04-10 04:29:52,475 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 04:29:52,476 - __main__ - INFO - Mode: NER Processing
+2026-04-10 04:30:59,257 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 04:30:59,257 - __main__ - INFO - Mode: NER Processing
+2026-04-10 05:45:15,896 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 05:45:15,896 - __main__ - INFO - Mode: NER Processing
+2026-04-10 05:50:53,352 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 05:50:53,352 - __main__ - INFO - Mode: NER Processing
+2026-04-10 05:54:01,698 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 05:54:01,698 - __main__ - INFO - Mode: NER Processing
+2026-04-10 06:42:14,340 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 06:42:14,340 - __main__ - INFO - Mode: NER Processing
+2026-04-10 06:46:00,523 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 06:46:00,523 - __main__ - INFO - Mode: NER Processing
+2026-04-10 10:15:24,638 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-10 10:15:24,638 - __main__ - INFO - Mode: NER Processing
+2026-04-10 17:59:12,830 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-11 02:35:34,825 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-11 02:35:34,826 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-11 02:38:07,620 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-11 02:38:07,620 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-11 03:37:40,466 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-11 03:37:40,466 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-11 04:49:10,132 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-11 04:49:10,132 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-11 04:49:16,695 - __main__ - ERROR - Relationship extraction failed: [Errno 2] No such file or directory: '/workspace/FYP Short/data/raw/kg/ner_inference.jsonl'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 247, in _run_rel_extraction
+    rel_extractor.extract_relationships()
+  File "/workspace/FYP Short/src/data/kg/rel_extractor.py", line 152, in extract_relationships
+    with open(self.ner_data_path, "r", encoding="utf-8") as f_in:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/FYP Short/data/raw/kg/ner_inference.jsonl'
+2026-04-11 04:49:16,701 - __main__ - ERROR - Pipeline failed unexpectedly: [Errno 2] No such file or directory: '/workspace/FYP Short/data/raw/kg/ner_inference.jsonl'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 155, in main
+    _run_rel_extraction(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 247, in _run_rel_extraction
+    rel_extractor.extract_relationships()
+  File "/workspace/FYP Short/src/data/kg/rel_extractor.py", line 152, in extract_relationships
+    with open(self.ner_data_path, "r", encoding="utf-8") as f_in:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/FYP Short/data/raw/kg/ner_inference.jsonl'
+2026-04-11 04:50:09,263 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-11 04:50:09,264 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-11 05:18:18,809 - __main__ - INFO - Relationship extraction completed successfully
+2026-04-11 19:00:34,594 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-11 19:00:34,594 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-11 19:01:13,456 - __main__ - INFO - Relationship extraction completed successfully
+2026-04-11 19:02:41,228 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-11 19:02:41,228 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-11 19:02:48,716 - __main__ - INFO - Relationship extraction completed successfully
+2026-04-11 20:49:46,339 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-11 20:49:46,340 - __main__ - INFO - Mode: NER Processing
+2026-04-11 20:50:03,687 - __main__ - ERROR - Named Entity Recognition failed: 'NERPipeline' object has no attribute 'parsed_count'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 480, in run_pipeline
+    if self.parsed_count >= self.to_parse_batch:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'NERPipeline' object has no attribute 'parsed_count'
+2026-04-11 20:50:03,694 - __main__ - ERROR - Pipeline failed unexpectedly: 'NERPipeline' object has no attribute 'parsed_count'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 153, in main
+    _run_ner_pipeline(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 480, in run_pipeline
+    if self.parsed_count >= self.to_parse_batch:
+       ^^^^^^^^^^^^^^^^^
+AttributeError: 'NERPipeline' object has no attribute 'parsed_count'
+2026-04-11 20:51:04,755 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-11 20:51:04,756 - __main__ - INFO - Mode: NER Processing
+2026-04-11 21:28:06,944 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-11 21:28:06,944 - __main__ - INFO - Mode: NER Processing
+2026-04-11 21:29:15,023 - __main__ - ERROR - Named Entity Recognition failed: 'dict' object has no attribute 'append'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 515, in run_pipeline
+    formatted = self._format_results(completed_groups, results)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 772, in _format_results
+    output.append({"date": date, "records": date_outputs})
+    ^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+2026-04-11 21:29:15,031 - __main__ - ERROR - Pipeline failed unexpectedly: 'dict' object has no attribute 'append'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 153, in main
+    _run_ner_pipeline(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 515, in run_pipeline
+    formatted = self._format_results(completed_groups, results)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 772, in _format_results
+    output.append({"date": date, "records": date_outputs})
+    ^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+2026-04-11 21:43:41,642 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-11 21:43:41,642 - __main__ - INFO - Mode: NER Processing
+2026-04-11 21:44:50,037 - __main__ - ERROR - Named Entity Recognition failed: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 503, in run_pipeline
+    self._partition_by_date_boundary(texts)
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 618, in _partition_by_date_boundary
+    date_key = self._parse_date_key(entry.get("date"))
+                                    ^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-04-11 21:44:50,046 - __main__ - ERROR - Pipeline failed unexpectedly: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 153, in main
+    _run_ner_pipeline(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 503, in run_pipeline
+    self._partition_by_date_boundary(texts)
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 618, in _partition_by_date_boundary
+    date_key = self._parse_date_key(entry.get("date"))
+                                    ^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-04-11 21:56:58,364 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-11 21:56:58,365 - __main__ - INFO - Mode: NER Processing
+2026-04-11 22:03:13,418 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-11 22:03:13,419 - __main__ - INFO - Mode: NER Processing
+2026-04-12 11:35:16,958 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-12 16:49:41,900 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-12 16:49:41,901 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-12 16:56:29,220 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-12 16:56:29,221 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-13 12:28:20,173 - __main__ - INFO - Starting pipeline in mode: Rel-Extract
+2026-04-13 12:28:20,173 - __main__ - INFO - Mode: Relationship Extraction
+2026-04-13 14:19:43,703 - __main__ - INFO - Relationship extraction completed successfully
+2026-04-20 12:39:22,004 - __main__ - INFO - Starting pipeline in mode: KB-Rebuild
+2026-04-20 12:39:22,005 - __main__ - INFO - Mode: KB Rebuild
+2026-04-20 12:39:22,007 - __main__ - ERROR - KB rebuild failed: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 192, in _run_kb_rebuild
+    nlp: spacy.Language = spacy.load(model_name)
+                          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/__init__.py", line 74, in load
+    return util.load_model(
+           ^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/util.py", line 531, in load_model
+    raise IOError(Errors.E050.format(name=name))
+OSError: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+2026-04-20 12:39:22,010 - __main__ - ERROR - Pipeline failed unexpectedly: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 151, in main
+    _run_kb_rebuild(config["ner_param"]["model_name"], config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 192, in _run_kb_rebuild
+    nlp: spacy.Language = spacy.load(model_name)
+                          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/__init__.py", line 74, in load
+    return util.load_model(
+           ^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/util.py", line 531, in load_model
+    raise IOError(Errors.E050.format(name=name))
+OSError: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+2026-04-20 13:35:50,375 - __main__ - INFO - Starting pipeline in mode: KB-Rebuild
+2026-04-20 13:35:50,375 - __main__ - INFO - Mode: KB Rebuild
+2026-04-20 13:36:03,134 - __main__ - INFO - KB rebuild completed successfully
+2026-04-20 13:53:44,755 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 13:53:44,755 - __main__ - INFO - Mode: NER Processing
+2026-04-20 13:54:04,863 - __main__ - ERROR - Named Entity Recognition failed: 'holding_fin_dir'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 472, in run_pipeline
+    self.run_injection_normalization()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 715, in run_injection_normalization
+    final_dir: Path = main_dir_path / self.config["storage"]["holding_fin_dir"]
+                                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'holding_fin_dir'
+2026-04-20 13:54:04,871 - __main__ - ERROR - Pipeline failed unexpectedly: 'holding_fin_dir'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 153, in main
+    _run_ner_pipeline(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 472, in run_pipeline
+    self.run_injection_normalization()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 715, in run_injection_normalization
+    final_dir: Path = main_dir_path / self.config["storage"]["holding_fin_dir"]
+                                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'holding_fin_dir'
+2026-04-20 13:56:33,996 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 13:56:33,996 - __main__ - INFO - Mode: NER Processing
+2026-04-20 13:57:07,909 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-20 14:04:56,949 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 14:04:56,949 - __main__ - INFO - Mode: NER Processing
+2026-04-20 14:05:34,562 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-20 14:13:16,667 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 14:13:16,667 - __main__ - INFO - Mode: NER Processing
+2026-04-20 14:13:36,690 - __main__ - ERROR - Named Entity Recognition failed: Extra data: line 1 column 3622 (char 3621)
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 472, in run_pipeline
+    self.run_injection_normalization()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 634, in run_injection_normalization
+    record: Dict[str, Any] = json.loads(line)
+                             ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 3622 (char 3621)
+2026-04-20 14:13:36,699 - __main__ - ERROR - Pipeline failed unexpectedly: Extra data: line 1 column 3622 (char 3621)
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 153, in main
+    _run_ner_pipeline(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 472, in run_pipeline
+    self.run_injection_normalization()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 634, in run_injection_normalization
+    record: Dict[str, Any] = json.loads(line)
+                             ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 3622 (char 3621)
+2026-04-20 14:17:09,602 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 14:17:09,602 - __main__ - INFO - Mode: NER Processing
+2026-04-20 14:17:30,253 - __main__ - ERROR - Named Entity Recognition failed: Extra data: line 1 column 3622 (char 3621)
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 472, in run_pipeline
+    self.run_injection_normalization()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 635, in run_injection_normalization
+    record: Dict[str, Any] = json.loads(line)
+                             ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 3622 (char 3621)
+2026-04-20 14:17:30,267 - __main__ - ERROR - Pipeline failed unexpectedly: Extra data: line 1 column 3622 (char 3621)
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 153, in main
+    _run_ner_pipeline(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 225, in _run_ner_pipeline
+    pipeline.run_pipeline()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 472, in run_pipeline
+    self.run_injection_normalization()
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 635, in run_injection_normalization
+    record: Dict[str, Any] = json.loads(line)
+                             ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 3622 (char 3621)
+2026-04-20 14:19:27,854 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 14:19:27,854 - __main__ - INFO - Mode: NER Processing
+2026-04-20 14:20:01,117 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 14:20:01,118 - __main__ - INFO - Mode: NER Processing
+2026-04-20 14:23:48,436 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 14:23:48,436 - __main__ - INFO - Mode: NER Processing
+2026-04-20 15:04:57,752 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-20 16:48:54,853 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-20 16:48:54,853 - __main__ - INFO - Mode: NER Processing
+2026-04-20 16:50:16,035 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-21 03:40:25,701 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-21 03:40:25,701 - __main__ - INFO - Mode: NER Processing
+2026-04-21 03:48:17,138 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-21 08:13:27,966 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-21 08:13:27,966 - __main__ - INFO - Mode: NER Processing
+2026-04-21 15:18:25,502 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-21 15:18:25,502 - __main__ - INFO - Mode: NER Processing
+2026-04-21 15:24:10,549 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-23 01:48:26,296 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-23 01:48:26,296 - __main__ - INFO - Mode: NER Processing
+2026-04-23 02:04:29,795 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-23 13:23:05,246 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-23 13:23:05,246 - __main__ - INFO - Mode: NER Processing
+2026-04-23 13:32:23,898 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-04-30 08:28:25,186 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-30 08:28:25,187 - __main__ - INFO - Mode: NER Processing
+2026-04-30 08:28:25,209 - __main__ - ERROR - Named Entity Recognition failed: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 224, in _run_ner_pipeline
+    pipeline: NERPipeline = NERPipeline(config_path=str(config_path))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 376, in __init__
+    self.nlp = spacy.load(model_name, exclude=self.disabled_pipes)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/__init__.py", line 74, in load
+    return util.load_model(
+           ^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/util.py", line 531, in load_model
+    raise IOError(Errors.E050.format(name=name))
+OSError: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+2026-04-30 08:28:25,229 - __main__ - ERROR - Pipeline failed unexpectedly: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 153, in main
+    _run_ner_pipeline(config_path, logger)
+  File "/workspace/FYP Short/src/data/kg/kg_pipeline.py", line 224, in _run_ner_pipeline
+    pipeline: NERPipeline = NERPipeline(config_path=str(config_path))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FYP Short/src/data/kg/ner.py", line 376, in __init__
+    self.nlp = spacy.load(model_name, exclude=self.disabled_pipes)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/__init__.py", line 74, in load
+    return util.load_model(
+           ^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/spacy/util.py", line 531, in load_model
+    raise IOError(Errors.E050.format(name=name))
+OSError: [E050] Can't find model 'en_core_web_md'. It doesn't seem to be a Python package or a valid path to a data directory.
+2026-04-30 08:29:51,456 - __main__ - INFO - Starting pipeline in mode: NER
+2026-04-30 08:29:51,457 - __main__ - INFO - Mode: NER Processing
+2026-04-30 09:30:26,612 - __main__ - INFO - Named Entity Recognition completed successfully
+2026-05-03 09:07:46,706 - __main__ - INFO - Starting pipeline in mode: NER
+2026-05-03 09:07:46,707 - __main__ - INFO - Mode: NER Processing
+2026-05-03 10:11:22,540 - __main__ - INFO - Named Entity Recognition completed successfully

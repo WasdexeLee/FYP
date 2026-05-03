@@ -1,0 +1,247 @@
+2026-04-21 23:52:17,890 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-21 23:52:17,891 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-21 23:52:17,897 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-21 23:53:05,762 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-21 23:53:05,763 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-21 23:53:05,765 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 1 epochs
+2026-04-21 23:53:28,796 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-21 23:53:28,796 - models.tpa_lstm - INFO - TPA-LSTM Evaluating model
+2026-04-21 23:54:07,929 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-21 23:54:07,934 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-21 23:54:07,936 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 1 epochs
+2026-04-21 23:54:27,080 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-21 23:54:27,081 - models.tpa_lstm - INFO - TPA-LSTM Evaluating model
+2026-04-22 09:28:30,429 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:28:30,429 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-22 09:28:30,432 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:31:22,787 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 09:31:22,788 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:34:18,476 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:34:18,477 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-22 09:34:18,479 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:34:19,937 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:34:19,938 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:34:19,940 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:37:22,544 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 09:37:22,544 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:37:41,876 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 09:37:41,876 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:50:27,282 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:50:27,282 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:50:27,284 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:50:27,289 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:50:27,290 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:50:27,293 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:51:07,817 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:51:07,817 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:51:07,820 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:52:48,108 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 09:52:48,109 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:54:24,596 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 09:54:24,596 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:54:27,206 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:54:27,207 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:54:27,209 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:54:52,491 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:54:52,491 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:54:52,493 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:58:15,662 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 09:58:15,662 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:58:20,264 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 09:58:20,264 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:58:33,138 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:58:33,139 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:58:33,142 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 09:58:39,209 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 09:58:39,209 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 09:58:39,212 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:01:52,579 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:01:52,580 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:02:07,755 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:02:07,755 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:02:26,195 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:02:26,196 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 10:02:26,198 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:02:27,567 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:02:27,568 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-22 10:02:27,570 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:05:47,377 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:05:47,378 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:06:09,613 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:06:09,613 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:06:53,417 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:06:53,418 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:06:53,420 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:06:58,139 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:06:58,140 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:06:58,142 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:09:57,268 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:09:57,268 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:10:06,253 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:10:06,254 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:11:40,711 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:11:40,711 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:11:40,714 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:11:53,086 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:11:53,086 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:11:53,089 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:15:25,019 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:15:25,020 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:15:26,704 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:15:26,705 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:16:06,402 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:16:06,402 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:16:06,405 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:16:06,743 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:16:06,743 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:16:06,745 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:18:49,623 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:18:49,623 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:19:26,583 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:19:26,583 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:20:28,599 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:20:28,599 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-22 10:20:28,602 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:23:00,413 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:23:00,413 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:24:21,379 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:24:21,379 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:24:21,382 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:26:16,934 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:26:16,934 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:27:32,086 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-22 10:27:32,086 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-22 10:27:32,089 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-22 10:30:11,627 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-22 10:30:11,627 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 14:49:06,350 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 14:49:06,351 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-23 14:49:06,354 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 14:52:59,060 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 14:52:59,061 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 14:55:36,705 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 14:55:36,705 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-23 14:55:36,708 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 14:58:26,335 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 14:58:26,336 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 14:58:56,733 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 14:58:56,734 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-23 14:58:56,736 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:01:53,892 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:01:53,893 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:04:07,234 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:04:07,234 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-23 15:04:07,237 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:06:50,222 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:06:50,223 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:14:30,313 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:14:30,314 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 15:14:30,317 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:17:49,360 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:17:49,361 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:18:04,258 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:18:04,259 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 15:18:04,262 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:20:52,881 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:20:52,881 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:21:25,599 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:21:25,599 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 15:21:25,602 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:24:26,006 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:24:26,007 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:30:07,335 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:30:07,336 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 15:30:07,338 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:33:08,965 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:33:08,966 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:34:15,836 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:34:15,838 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 15:34:15,842 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:37:29,474 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:37:29,474 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:38:05,961 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:38:05,962 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-23 15:38:05,964 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:41:12,472 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:41:12,473 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:42:49,969 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:42:49,969 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-23 15:42:49,972 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:45:39,214 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:45:39,214 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:46:15,760 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:46:15,761 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 15:46:15,763 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 15:48:43,424 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 15:48:43,424 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:58:08,509 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 15:58:08,509 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 15:58:08,512 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 16:02:44,135 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 16:02:44,136 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 16:04:48,836 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 16:04:48,836 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 16:04:48,839 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 16:07:16,478 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 16:07:16,479 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 16:16:35,516 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 16:16:35,516 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-23 16:16:35,518 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 16:16:36,941 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 16:16:36,942 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 16:16:36,944 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 16:19:53,511 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 16:19:53,512 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 16:20:51,520 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-23 16:20:51,520 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 23:58:01,522 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 23:58:01,523 - models.tpa_lstm - INFO - Enhanced Page Rank TPA-LSTM Mode
+2026-04-23 23:58:01,525 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 23:58:23,370 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 23:58:23,370 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-23 23:58:23,372 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-23 23:58:24,434 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-23 23:58:24,435 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-23 23:58:24,437 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:02:01,732 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:02:01,733 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:03:05,243 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:03:05,244 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:03:42,417 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:03:42,417 - models.tpa_lstm - INFO - Baseline TPA-LSTM Mode
+2026-04-24 00:03:42,420 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:06:26,149 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:06:26,150 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:07:09,881 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:07:09,881 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-24 00:07:09,884 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:10:18,835 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:10:18,835 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:10:29,806 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:10:29,806 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-24 00:10:29,809 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:10:43,920 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:10:43,920 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-24 00:10:43,923 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:14:05,289 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:14:05,290 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:14:18,173 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:14:18,174 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:18:57,261 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:18:57,261 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-24 00:18:57,264 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:18:57,990 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:18:57,990 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-24 00:18:57,993 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:20:10,291 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:20:10,291 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-24 00:20:10,294 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:21:52,164 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:21:52,165 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:22:04,920 - models.tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-04-24 00:22:04,920 - models.tpa_lstm - INFO - Enhanced Hybrid TPA-LSTM Mode
+2026-04-24 00:22:04,921 - models.tpa_lstm - INFO - Starting training TPA-LSTM for 100 epochs
+2026-04-24 00:24:06,045 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:24:06,045 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:25:32,877 - models.tpa_lstm - INFO - TPA-LSTM training completed
+2026-04-24 00:25:32,877 - models.tpa_lstm - INFO - Evaluating LSTM model on log return forecasts

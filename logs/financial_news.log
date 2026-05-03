@@ -1,0 +1,309 @@
+2026-03-05 04:25:36,019 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 04:25:36,020 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 04:25:36,020 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 04:25:36,020 - financial_news - ERROR - Error fetching IVOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:25:36,021 - financial_news - ERROR - Error fetching VIOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:25:36,021 - financial_news - ERROR - Error fetching SPY: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:25:36,021 - financial_news - ERROR - Error fetching VOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:25:36,021 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 04:25:36,022 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 04:25:36,023 - financial_news - ERROR - Financial news scraping pipeline failed - no data retrieved
+2026-03-05 04:27:57,807 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 04:27:57,808 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 04:27:57,808 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 04:27:57,808 - financial_news - ERROR - Error fetching IVOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:27:57,808 - financial_news - ERROR - Error fetching VIOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:27:57,809 - financial_news - ERROR - Error fetching SPY: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:27:57,809 - financial_news - ERROR - Error fetching VOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:27:57,809 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 04:27:57,809 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 04:27:57,822 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 04:27:57,822 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 04:29:06,139 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 04:29:06,140 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 04:29:06,140 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 04:29:06,140 - financial_news - ERROR - Error fetching IVOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:29:06,141 - financial_news - ERROR - Error fetching VIOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:29:06,141 - financial_news - ERROR - Error fetching SPY: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:29:06,141 - financial_news - ERROR - Error fetching VOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:29:06,141 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 04:29:06,142 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 04:29:06,153 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 04:29:06,153 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 04:30:56,605 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 04:30:56,605 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 04:30:56,606 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 04:30:56,606 - financial_news - ERROR - Error fetching IVOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:30:56,607 - financial_news - ERROR - Error fetching VIOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:30:56,607 - financial_news - ERROR - Error fetching SPY: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:30:56,607 - financial_news - ERROR - Error fetching VOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:30:56,607 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 04:30:56,608 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 04:30:56,619 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 04:30:56,620 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 04:54:54,979 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 04:54:54,979 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 04:54:54,979 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 04:54:54,980 - financial_news - ERROR - Error fetching IVOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:54:54,980 - financial_news - ERROR - Error fetching VIOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:54:54,980 - financial_news - ERROR - Error fetching SPY: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:54:54,980 - financial_news - ERROR - Error fetching VOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 04:54:54,981 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 04:54:54,981 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 04:54:54,992 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 04:54:54,992 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:01:41,119 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:01:41,120 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:01:41,120 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:01:41,120 - financial_news - ERROR - Error fetching IVOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:41,121 - financial_news - ERROR - Error fetching VIOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:41,121 - financial_news - ERROR - Error fetching SPY: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:41,121 - financial_news - ERROR - Error fetching VOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:41,121 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:01:41,121 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:01:41,133 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:01:41,134 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:01:55,761 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:01:55,761 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:01:55,761 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:01:55,762 - financial_news - ERROR - Error fetching IVOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:55,762 - financial_news - ERROR - Error fetching VIOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:55,763 - financial_news - ERROR - Error fetching SPY: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:55,763 - financial_news - ERROR - Error fetching VOO: 'Ticker' object has no attribute 'holdings'
+2026-03-05 05:01:55,763 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:01:55,763 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:01:55,773 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:01:55,774 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:04:19,228 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:04:19,229 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:04:19,229 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:04:19,632 - financial_news - ERROR - Error fetching IVOO: 'Symbol'
+2026-03-05 05:04:19,673 - financial_news - ERROR - Error fetching VIOO: 'Symbol'
+2026-03-05 05:04:19,706 - financial_news - ERROR - Error fetching SPY: 'Symbol'
+2026-03-05 05:04:19,733 - financial_news - ERROR - Error fetching VOO: 'Symbol'
+2026-03-05 05:04:19,733 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:04:19,733 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:04:19,743 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:04:19,744 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:05:00,886 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:05:00,886 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:05:00,886 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:05:01,520 - financial_news - ERROR - Error fetching IVOO: 'Symbol'
+2026-03-05 05:05:01,553 - financial_news - ERROR - Error fetching VIOO: 'Symbol'
+2026-03-05 05:05:01,584 - financial_news - ERROR - Error fetching SPY: 'Symbol'
+2026-03-05 05:05:01,613 - financial_news - ERROR - Error fetching VOO: 'Symbol'
+2026-03-05 05:05:01,613 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:05:01,614 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:05:01,626 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:05:01,627 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:05:32,132 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:05:32,133 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:05:32,133 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:05:32,437 - financial_news - ERROR - Error fetching IVOO: 'Symbol'
+2026-03-05 05:05:32,465 - financial_news - ERROR - Error fetching VIOO: 'Symbol'
+2026-03-05 05:05:32,495 - financial_news - ERROR - Error fetching SPY: 'Symbol'
+2026-03-05 05:05:32,530 - financial_news - ERROR - Error fetching VOO: 'Symbol'
+2026-03-05 05:05:32,530 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:05:32,530 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:05:32,543 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:05:32,544 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:05:44,496 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:05:44,496 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:05:44,496 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:05:44,794 - financial_news - ERROR - Error fetching IVOO: 'Symbol'
+2026-03-05 05:05:44,826 - financial_news - ERROR - Error fetching VIOO: 'Symbol'
+2026-03-05 05:05:44,858 - financial_news - ERROR - Error fetching SPY: 'Symbol'
+2026-03-05 05:05:44,888 - financial_news - ERROR - Error fetching VOO: 'Symbol'
+2026-03-05 05:05:44,888 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:05:44,889 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:05:44,900 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:05:44,900 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:06:33,349 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:06:33,350 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:06:33,350 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:06:33,655 - financial_news - ERROR - Error fetching IVOO: 'Symbol'
+2026-03-05 05:06:33,689 - financial_news - ERROR - Error fetching VIOO: 'Symbol'
+2026-03-05 05:06:33,723 - financial_news - ERROR - Error fetching SPY: 'Symbol'
+2026-03-05 05:06:33,756 - financial_news - ERROR - Error fetching VOO: 'Symbol'
+2026-03-05 05:06:33,757 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:06:33,757 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:06:33,767 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:06:33,768 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:06:45,340 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:06:45,340 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:06:45,341 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:06:45,639 - financial_news - ERROR - Error fetching IVOO: 'Symbol'
+2026-03-05 05:06:45,681 - financial_news - ERROR - Error fetching VIOO: 'Symbol'
+2026-03-05 05:06:45,713 - financial_news - ERROR - Error fetching SPY: 'Symbol'
+2026-03-05 05:06:45,745 - financial_news - ERROR - Error fetching VOO: 'Symbol'
+2026-03-05 05:06:45,746 - financial_news - INFO - Total Unique Tickers to fetch: 0
+2026-03-05 05:06:45,746 - financial_news - ERROR - No holdings found to fetch news for.
+2026-03-05 05:06:45,756 - financial_news - INFO - Saved financial news data to /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:06:45,756 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/etf_related_news_2023_present.csv
+2026-03-05 05:09:19,445 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:09:19,445 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:09:19,445 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:09:19,765 - financial_news - INFO - IVOO: Found 10 holdings.
+2026-03-05 05:09:19,800 - financial_news - INFO - VIOO: Found 10 holdings.
+2026-03-05 05:09:19,839 - financial_news - INFO - SPY: Found 10 holdings.
+2026-03-05 05:09:19,870 - financial_news - INFO - VOO: Found 10 holdings.
+2026-03-05 05:09:19,870 - financial_news - INFO - Total Unique Tickers to fetch: 30
+2026-03-05 05:09:45,224 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:09:45,224 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:09:45,224 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:09:45,623 - financial_news - INFO - IVOO: Found 10 holdings.
+2026-03-05 05:09:45,655 - financial_news - INFO - VIOO: Found 10 holdings.
+2026-03-05 05:09:45,692 - financial_news - INFO - SPY: Found 10 holdings.
+2026-03-05 05:09:45,726 - financial_news - INFO - VOO: Found 10 holdings.
+2026-03-05 05:09:45,726 - financial_news - INFO - Total Unique Tickers to fetch: 30
+2026-03-05 05:09:51,132 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:09:51,133 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:09:51,133 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:09:51,455 - financial_news - INFO - IVOO: Found 10 holdings.
+2026-03-05 05:09:51,494 - financial_news - INFO - VIOO: Found 10 holdings.
+2026-03-05 05:09:51,523 - financial_news - INFO - SPY: Found 10 holdings.
+2026-03-05 05:09:51,555 - financial_news - INFO - VOO: Found 10 holdings.
+2026-03-05 05:09:51,555 - financial_news - INFO - Total Unique Tickers to fetch: 30
+2026-03-05 05:10:20,597 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:10:20,597 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:10:20,598 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:10:20,969 - financial_news - INFO - IVOO: Found 10 holdings.
+2026-03-05 05:10:21,000 - financial_news - INFO - VIOO: Found 10 holdings.
+2026-03-05 05:10:21,027 - financial_news - INFO - SPY: Found 10 holdings.
+2026-03-05 05:10:21,067 - financial_news - INFO - VOO: Found 10 holdings.
+2026-03-05 05:10:21,068 - financial_news - INFO - Total Unique Tickers to fetch: 30
+2026-03-05 05:58:05,498 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-05 05:58:05,499 - financial_news - INFO - Starting financial news scraping from 2023-01-01 to 2025-12-31...
+2026-03-05 05:58:05,499 - financial_news - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-05 05:58:05,819 - financial_news - INFO - IVOO: Found 10 holdings.
+2026-03-05 05:58:05,914 - financial_news - INFO - VIOO: Found 10 holdings.
+2026-03-05 05:58:05,945 - financial_news - INFO - SPY: Found 10 holdings.
+2026-03-05 05:58:05,975 - financial_news - INFO - VOO: Found 10 holdings.
+2026-03-05 05:58:05,975 - financial_news - INFO - Total Unique Tickers to fetch: 30
+2026-03-05 05:58:05,975 - financial_news - INFO - Fetching news from FMP for 30 tickers...
+2026-03-05 05:58:06,896 - financial_news - ERROR - Error fetching LITE: 403
+2026-03-05 05:58:08,321 - financial_news - ERROR - Error fetching AMZN: 403
+2026-03-05 05:58:09,712 - financial_news - ERROR - Error fetching ILMN: 403
+2026-03-05 05:58:11,104 - financial_news - ERROR - Error fetching ARWR: 403
+2026-03-05 05:58:12,564 - financial_news - ERROR - Error fetching CASY: 403
+2026-03-05 05:58:13,970 - financial_news - ERROR - Error fetching RGLD: 403
+2026-03-05 05:58:15,391 - financial_news - ERROR - Error fetching AVGO: 403
+2026-03-05 05:58:16,791 - financial_news - ERROR - Error fetching NVDA: 403
+2026-03-05 05:58:18,178 - financial_news - ERROR - Error fetching PRIM: 403
+2026-03-05 05:58:23,178 - financial_news - ERROR - Error fetching MSFT: 403
+2026-03-05 05:58:24,597 - financial_news - ERROR - Error fetching IDCC: 403
+2026-03-05 05:58:25,990 - financial_news - ERROR - Error fetching META: 403
+2026-03-05 05:58:27,421 - financial_news - ERROR - Error fetching GOOG: 403
+2026-03-05 05:58:28,879 - financial_news - ERROR - Error fetching PSTG: 403
+2026-03-05 05:58:30,311 - financial_news - ERROR - Error fetching AAPL: 403
+2026-03-05 05:58:31,706 - financial_news - ERROR - Error fetching MOG-A: 403
+2026-03-05 05:58:33,090 - financial_news - ERROR - Error fetching GOOGL: 403
+2026-03-05 05:58:34,471 - financial_news - ERROR - Error fetching JBTM: 403
+2026-03-05 05:58:35,859 - financial_news - ERROR - Error fetching JXN: 403
+2026-03-05 05:58:37,309 - financial_news - ERROR - Error fetching CIEN: 403
+2026-03-05 05:58:38,695 - financial_news - ERROR - Error fetching SOLS: 403
+2026-03-05 05:58:40,089 - financial_news - ERROR - Error fetching COHR: 403
+2026-03-05 05:58:41,468 - financial_news - ERROR - Error fetching FLEX: 403
+2026-03-05 05:58:42,872 - financial_news - ERROR - Error fetching LKQ: 403
+2026-03-05 05:58:44,254 - financial_news - ERROR - Error fetching FTI: 403
+2026-03-05 05:58:45,644 - financial_news - ERROR - Error fetching CW: 403
+2026-03-05 05:58:47,033 - financial_news - ERROR - Error fetching LUMN: 403
+2026-03-05 05:58:48,454 - financial_news - ERROR - Error fetching TSLA: 403
+2026-03-05 05:58:49,847 - financial_news - ERROR - Error fetching CTRE: 403
+2026-03-05 05:58:51,230 - financial_news - ERROR - Error fetching BRK-B: 403
+2026-03-05 05:58:51,731 - financial_news - INFO - Fetched 0 total articles
+2026-03-11 09:57:07,055 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-11 09:57:07,056 - financial_news - INFO - Starting financial news scraping from 2024-01-01T00:00:00Z to 2025-12-31T23:59:59Z...
+2026-03-11 09:58:04,719 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-11 09:58:04,720 - financial_news - INFO - Starting financial news scraping from 2024-01-01T00:00:00Z to 2025-12-31T23:59:59Z...
+2026-03-11 09:58:04,720 - financial_news - INFO - Fetching news from Massive
+2026-03-11 10:12:33,987 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-11 10:12:33,988 - financial_news - INFO - Starting financial news scraping from 2024-01-01T00:00:00Z to 2025-12-31T23:59:59Z...
+2026-03-11 10:12:33,988 - financial_news - INFO - Fetching news from Massive
+2026-03-11 10:13:56,143 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-11 10:13:56,143 - financial_news - INFO - Starting financial news scraping from 2024-01-08T22:50:18Z to 2025-12-31T23:59:59Z...
+2026-03-11 10:13:56,144 - financial_news - INFO - Fetching news from Massive
+2026-03-12 01:37:23,025 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 01:37:23,026 - financial_news - INFO - Starting financial news scraping from 2024-05-03T13:40:12Z to 2025-12-31T23:59:59Z...
+2026-03-12 01:37:23,026 - financial_news - INFO - Fetching news from Massive
+2026-03-12 02:13:07,022 - financial_news - INFO - Fetched 107027 total articles
+2026-03-12 02:13:07,024 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 09:31:16,296 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 09:31:16,296 - financial_news - INFO - Starting financial news scraping from 2024-01-01T00:00:00Z to 2025-12-31T23:59:59Z...
+2026-03-12 09:31:28,011 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 09:31:58,030 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 09:31:58,030 - financial_news - INFO - Starting financial news scraping from 2024-01-01T00:00:00Z to 2025-12-31T23:59:59Z...
+2026-03-12 09:31:58,030 - financial_news - INFO - Fetching news from Massive
+2026-03-12 09:35:17,332 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 09:35:17,332 - financial_news - INFO - Starting financial news scraping from 2024-01-01T00:00:00Z to 2025-12-31T23:59:59Z...
+2026-03-12 09:35:17,332 - financial_news - INFO - Fetching news from Massive
+2026-03-12 09:49:45,245 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 09:49:45,247 - financial_news - INFO - Fetched 34638 total articles
+2026-03-12 09:49:50,265 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 09:52:35,526 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 09:52:35,526 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 09:52:35,527 - financial_news - INFO - Fetching news from Massive
+2026-03-12 09:52:38,142 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 09:52:38,144 - financial_news - INFO - Fetched 3 total articles
+2026-03-12 09:52:42,203 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 09:55:43,997 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 09:55:43,998 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 09:55:43,998 - financial_news - INFO - Fetching news from Massive
+2026-03-12 09:55:46,958 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 09:55:46,960 - financial_news - INFO - Fetched 3 total articles
+2026-03-12 09:55:51,222 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 10:00:37,466 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:00:37,467 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:00:37,467 - financial_news - INFO - Fetching news from Massive
+2026-03-12 10:00:40,063 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 10:00:40,066 - financial_news - INFO - Fetched 3 total articles
+2026-03-12 10:00:44,355 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 10:03:34,913 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:03:34,913 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:03:34,914 - financial_news - INFO - Fetching news from Massive
+2026-03-12 10:03:37,714 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 10:03:37,716 - financial_news - INFO - Fetched 2 total articles
+2026-03-12 10:03:42,179 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 10:04:28,536 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:04:28,536 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:04:28,536 - financial_news - INFO - Fetching news from Massive
+2026-03-12 10:04:30,985 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 10:04:30,987 - financial_news - INFO - Fetched 2 total articles
+2026-03-12 10:04:35,072 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 10:04:43,939 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:04:43,939 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:04:43,939 - financial_news - INFO - Fetching news from Massive
+2026-03-12 10:04:46,968 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 10:04:46,970 - financial_news - INFO - Fetched 2 total articles
+2026-03-12 10:04:51,070 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 10:05:25,992 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:05:25,992 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:05:25,993 - financial_news - INFO - Fetching news from Massive
+2026-03-12 10:05:29,216 - financial_news - ERROR - Exception fetching news: No features in text.
+2026-03-12 10:05:29,218 - financial_news - INFO - Fetched 2 total articles
+2026-03-12 10:05:33,277 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 10:08:17,370 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:08:17,370 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:08:17,370 - financial_news - INFO - Fetching news from Massive
+2026-03-12 10:08:40,272 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:08:40,273 - financial_news - INFO - Starting financial news scraping from 2024-03-12T16:58:18Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:08:40,273 - financial_news - INFO - Fetching news from Massive
+2026-03-12 10:09:01,693 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 10:09:01,693 - financial_news - INFO - Starting financial news scraping from 2024-01-01T00:00:00Z to 2025-12-31T23:59:59Z...
+2026-03-12 10:09:01,693 - financial_news - INFO - Fetching news from Massive
+2026-03-12 11:14:57,943 - financial_news - ERROR - Exception fetching news: HTTPSConnectionPool(host='api.massive.com', port=443): Read timed out.
+2026-03-12 11:14:57,951 - financial_news - INFO - Fetched 155889 total articles
+2026-03-12 11:15:06,520 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-03-12 11:19:16,450 - financial_news - INFO - Starting financial news scraping pipeline
+2026-03-12 11:19:16,450 - financial_news - INFO - Starting financial news scraping from 2025-12-19T17:10:01Z to 2025-12-31T23:59:59Z...
+2026-03-12 11:19:16,450 - financial_news - INFO - Fetching news from Massive
+2026-03-12 11:19:40,472 - financial_news - INFO - Fetched 1847 total articles
+2026-03-12 11:19:46,351 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl
+2026-04-30 18:14:52,859 - financial_news - INFO - Starting financial news scraping pipeline
+2026-04-30 18:14:52,859 - financial_news - INFO - Starting financial news scraping from 2023-05-21T00:00:00Z to 2023-11-30T23:59:59Z...
+2026-04-30 18:14:52,859 - financial_news - INFO - Fetching news from Massive
+2026-04-30 18:27:51,527 - financial_news - INFO - Starting financial news scraping pipeline
+2026-04-30 18:27:51,527 - financial_news - INFO - Starting financial news scraping from 2023-05-21T00:00:00Z to 2023-11-30T23:59:59Z...
+2026-04-30 18:27:51,527 - financial_news - INFO - Fetching news from Massive
+2026-04-30 19:07:54,390 - financial_news - INFO - Fetched 75893 total articles
+2026-04-30 19:07:54,392 - financial_news - INFO - Financial news scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/financial_news.jsonl

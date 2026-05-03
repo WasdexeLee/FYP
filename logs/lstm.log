@@ -1,0 +1,433 @@
+2026-04-21 23:49:54,255 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-21 23:49:54,255 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-21 23:49:54,257 - models.lstm - INFO - Starting training LSTM for 1 epochs
+2026-04-21 23:49:57,853 - models.lstm - INFO - LSTM training completed
+2026-04-21 23:49:57,854 - models.lstm - INFO - LSTM Evaluating model
+2026-04-21 23:51:04,296 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-21 23:51:04,297 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-21 23:51:04,299 - models.lstm - INFO - Starting training LSTM for 1 epochs
+2026-04-21 23:51:07,369 - models.lstm - INFO - LSTM training completed
+2026-04-21 23:51:07,369 - models.lstm - INFO - LSTM Evaluating model
+2026-04-21 23:51:45,561 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-21 23:51:45,561 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-21 23:51:45,563 - models.lstm - INFO - Starting training LSTM for 1 epochs
+2026-04-21 23:51:48,799 - models.lstm - INFO - LSTM training completed
+2026-04-21 23:51:48,800 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:17:01,926 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:17:01,926 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:17:01,929 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:23:01,315 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:23:01,315 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:23:01,317 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:23:38,922 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:23:38,923 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:24:15,459 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:24:15,459 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:24:15,462 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:24:52,818 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:24:52,819 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:25:59,324 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:25:59,324 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 01:25:59,326 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:26:26,040 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:26:26,040 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:28:35,785 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:28:35,786 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 01:28:35,787 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:29:12,227 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:29:12,227 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:32:53,043 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:32:53,044 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:32:53,046 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:33:39,062 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:33:39,062 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:36:58,881 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:36:58,881 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:36:58,883 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:37:40,540 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:37:40,541 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:38:15,789 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:38:15,789 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:38:15,792 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:38:44,275 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:38:44,276 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:38:44,278 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:39:15,923 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:39:15,923 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:39:29,111 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:39:29,111 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:39:29,114 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:39:48,335 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:39:48,336 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:39:48,338 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:40:19,280 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:40:19,280 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:40:28,439 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:40:28,440 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:40:56,151 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:40:56,152 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:40:56,154 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:41:18,236 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:41:18,236 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:41:18,239 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:41:30,857 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:41:30,857 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:41:46,579 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:41:46,580 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:42:11,221 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:42:11,222 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:42:11,224 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:42:15,707 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:42:15,707 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:42:15,710 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:42:47,821 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:42:47,821 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:42:51,082 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:42:51,083 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:44:06,280 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:44:06,280 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 01:44:06,283 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:44:06,943 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:44:06,943 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:44:06,945 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:44:54,338 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:44:54,338 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:45:01,331 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:45:01,332 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:47:12,681 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:47:12,681 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:47:12,684 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:47:37,299 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:47:37,299 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:47:49,318 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:47:49,319 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:47:49,321 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:47:57,434 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:47:57,435 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:47:57,438 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:48:14,781 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:48:14,782 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:48:20,088 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:48:20,088 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:50:07,238 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:50:07,238 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:50:07,241 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:50:07,794 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:50:07,795 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:50:07,797 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:50:36,976 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:50:36,978 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:50:47,664 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:50:47,664 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:51:00,925 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:51:00,925 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:51:00,928 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:51:16,169 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:51:16,169 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:51:16,173 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:51:24,204 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:51:24,205 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:51:42,390 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:51:42,390 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:52:24,927 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:52:24,927 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:52:24,929 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:52:25,266 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 01:52:25,266 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 01:52:25,269 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 01:53:09,869 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:53:09,870 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 01:53:14,718 - models.lstm - INFO - LSTM training completed
+2026-04-22 01:53:14,719 - models.lstm - INFO - LSTM Evaluating model
+2026-04-22 07:43:13,062 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:43:13,063 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 07:43:13,066 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:43:38,540 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:43:38,541 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 07:43:38,544 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:43:49,451 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:43:49,451 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:45:52,322 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:45:52,323 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 07:45:52,325 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:46:25,886 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:46:25,887 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:46:39,258 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:46:39,259 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 07:46:39,261 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:47:09,841 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:47:09,841 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:48:15,209 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:48:15,209 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 07:48:15,212 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:48:51,224 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:48:51,224 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:49:01,207 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:49:01,207 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 07:49:01,210 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:49:15,222 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:49:15,223 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 07:49:15,226 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:49:41,364 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:49:41,365 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:49:45,914 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:49:45,914 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:51:52,419 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:51:52,419 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 07:51:52,421 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:51:53,890 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:51:53,890 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 07:51:53,893 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:52:25,744 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:52:25,744 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:52:33,829 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:52:33,830 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 07:52:37,040 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 07:52:37,041 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-22 07:52:37,043 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 07:53:11,250 - models.lstm - INFO - LSTM training completed
+2026-04-22 07:53:11,251 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:11:08,847 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:11:08,849 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:11:08,852 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:11:09,334 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:11:09,334 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:11:09,337 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:11:49,378 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:11:49,379 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:11:52,846 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:11:52,847 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:12:20,328 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:12:20,328 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:12:20,331 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:12:20,714 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:12:20,714 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:12:20,716 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:12:44,125 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:12:44,127 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:12:47,847 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:12:47,848 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:15:05,717 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:15:05,717 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:15:05,720 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:15:06,170 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:15:06,171 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:15:06,173 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:15:35,939 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:15:35,939 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:15:47,507 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:15:47,507 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:15:50,780 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:15:50,781 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:15:50,783 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:16:03,399 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:16:03,399 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:16:03,400 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:16:27,200 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:16:27,201 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:16:48,768 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:16:48,769 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:16:49,729 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:16:49,730 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:16:49,732 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:17:11,609 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:17:11,610 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:17:30,490 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:17:30,491 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:17:30,493 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:17:49,463 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:17:49,463 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 09:17:49,466 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:18:09,270 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:18:09,271 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:18:16,082 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:18:16,082 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:20:09,674 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:20:09,674 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 09:20:09,677 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:20:29,923 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:20:29,924 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 09:20:29,926 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:20:55,524 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:20:55,524 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:20:57,328 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:20:57,329 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:22:05,340 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:22:05,340 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 09:22:05,342 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:22:07,667 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 09:22:07,669 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 09:22:07,671 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 09:22:31,767 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:22:31,768 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 09:22:32,037 - models.lstm - INFO - LSTM training completed
+2026-04-22 09:22:32,038 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:06:37,581 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 10:06:37,582 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 10:06:37,584 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 10:23:57,614 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 10:23:57,614 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-22 10:23:57,617 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 10:27:35,451 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 10:27:35,451 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 10:27:35,457 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 10:28:02,156 - models.lstm - INFO - LSTM training completed
+2026-04-22 10:28:02,157 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:28:23,486 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 10:28:23,487 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 10:28:23,489 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 10:29:22,568 - models.lstm - INFO - LSTM training completed
+2026-04-22 10:29:22,568 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-22 10:29:46,004 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-22 10:29:46,004 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-22 10:29:46,009 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-22 10:30:21,974 - models.lstm - INFO - LSTM training completed
+2026-04-22 10:30:21,974 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 14:49:05,409 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 14:49:05,410 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-23 14:49:05,413 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 14:50:04,677 - models.lstm - INFO - LSTM training completed
+2026-04-23 14:50:04,677 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 14:55:35,832 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 14:55:35,833 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-23 14:55:35,835 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 14:56:30,598 - models.lstm - INFO - LSTM training completed
+2026-04-23 14:56:30,599 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 14:57:47,732 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 14:57:47,733 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-23 14:57:47,737 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 14:58:43,277 - models.lstm - INFO - LSTM training completed
+2026-04-23 14:58:43,278 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 14:59:03,196 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 14:59:03,197 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-23 14:59:03,199 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:00:26,450 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:00:26,451 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:01:46,336 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:01:46,337 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-23 15:01:46,339 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:02:31,118 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:02:31,118 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:03:47,345 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:03:47,345 - models.lstm - INFO - Baseline LSTM Mode
+2026-04-23 15:03:47,355 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:04:55,976 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:04:55,977 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:06:35,817 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:06:35,817 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:06:35,820 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:07:26,984 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:07:26,985 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:14:12,383 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:14:12,384 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:14:12,386 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:14:48,619 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:14:48,620 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:15:33,786 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:15:33,786 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:15:33,789 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:16:33,016 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:16:33,016 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:16:57,176 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:16:57,176 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:16:57,179 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:18:04,837 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:18:04,837 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:18:19,562 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:18:19,562 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:18:19,565 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:19:19,876 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:19:19,876 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:19:36,628 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:19:36,629 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:19:36,634 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:20:35,859 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:20:35,862 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:21:35,794 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:21:35,795 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:21:35,798 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:22:47,215 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:22:47,215 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:23:02,226 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:23:02,226 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:23:02,230 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:24:25,283 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:24:25,283 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:30:06,475 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:30:06,475 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:30:06,478 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:31:01,100 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:31:01,101 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:31:27,866 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:31:27,868 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:31:27,871 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:32:34,991 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:32:34,991 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:32:50,471 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:32:50,471 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:32:50,475 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:33:41,432 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:33:41,432 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:34:09,198 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:34:09,198 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:34:09,200 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:35:18,461 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:35:18,461 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:35:51,733 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:35:51,733 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:35:51,736 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:36:48,830 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:36:48,830 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:37:11,890 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:37:11,891 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:37:11,893 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:37:59,150 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:37:59,150 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:38:41,331 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:38:41,332 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:38:41,335 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:39:43,763 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:39:43,764 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:40:09,773 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:40:09,774 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:40:09,776 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:41:13,071 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:41:13,072 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:43:56,609 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:43:56,610 - models.lstm - INFO - Enhanced Page Rank LSTM Mode
+2026-04-23 15:43:56,614 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:44:52,786 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:44:52,787 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:48:46,456 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:48:46,457 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-23 15:48:46,459 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:49:34,829 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:49:34,830 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 15:58:28,851 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 15:58:28,851 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-23 15:58:28,854 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 15:59:25,548 - models.lstm - INFO - LSTM training completed
+2026-04-23 15:59:25,548 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 16:00:02,860 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 16:00:02,860 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-23 16:00:02,862 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 16:01:10,286 - models.lstm - INFO - LSTM training completed
+2026-04-23 16:01:10,286 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 16:02:00,462 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 16:02:00,462 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-23 16:02:00,465 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 16:02:49,110 - models.lstm - INFO - LSTM training completed
+2026-04-23 16:02:49,110 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-23 16:03:42,142 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-23 16:03:42,143 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-23 16:03:42,145 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-23 16:04:30,029 - models.lstm - INFO - LSTM training completed
+2026-04-23 16:04:30,029 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:07:11,644 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-24 00:07:11,644 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-24 00:07:11,647 - models.lstm - INFO - Starting training LSTM for 100 epochs
+2026-04-24 00:08:09,108 - models.lstm - INFO - LSTM training completed
+2026-04-24 00:08:09,109 - models.lstm - INFO - Evaluating LSTM model on log return forecasts
+2026-04-24 00:09:44,551 - models.lstm - INFO - ETF LSTM model built successfully
+2026-04-24 00:09:44,551 - models.lstm - INFO - Enhanced Hybrid LSTM Mode
+2026-04-24 00:09:44,553 - models.lstm - INFO - Starting training LSTM for 100 epochs

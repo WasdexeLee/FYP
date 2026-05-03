@@ -1,0 +1,92 @@
+2026-03-12 08:06:18,024 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:06:18,025 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:06:18,025 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:06:19,050 - holdings - WARNING - IVOO: No holdings data available in response.
+2026-03-12 08:06:20,650 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:06:21,943 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:06:23,078 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:06:23,579 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:10:13,866 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:10:13,866 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:10:13,867 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:10:45,821 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:10:45,822 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:10:45,835 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:17:27,572 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:17:27,573 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:17:27,573 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:17:33,873 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:17:33,873 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:17:33,873 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:17:34,514 - holdings - WARNING - IVOO: No holdings data available in response.
+2026-03-12 08:17:35,645 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:17:36,820 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:17:37,945 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:17:38,446 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:17:39,602 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:17:39,603 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:17:39,603 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:17:40,221 - holdings - WARNING - IVOO: No holdings data available in response.
+2026-03-12 08:17:41,278 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:17:42,387 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:17:43,475 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:17:43,976 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:17:48,364 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:17:48,364 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:17:48,365 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:17:48,975 - holdings - WARNING - IVOO: No holdings data available in response.
+2026-03-12 08:17:50,104 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:17:51,201 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:17:52,277 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:17:52,778 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:18:01,815 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:18:01,815 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:18:01,816 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:18:02,416 - holdings - WARNING - IVOO: No holdings data available in response.
+2026-03-12 08:18:03,511 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:18:04,590 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:18:05,672 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:18:06,173 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:19:39,800 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:19:39,800 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:19:39,800 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:19:40,819 - holdings - INFO - IVOO: Found 365 holdings.
+2026-03-12 08:19:42,376 - holdings - INFO - VIOO: Found 561 holdings.
+2026-03-12 08:19:43,968 - holdings - INFO - SPY: Found 464 holdings.
+2026-03-12 08:19:45,495 - holdings - INFO - VOO: Found 501 holdings.
+2026-03-12 08:19:45,996 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:20:58,807 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:20:58,808 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:20:58,808 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:21:05,648 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:21:05,648 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:21:05,649 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:21:06,697 - holdings - INFO - IVOO: Found 365 holdings.
+2026-03-12 08:21:07,746 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:21:08,789 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:21:09,878 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:21:10,379 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:21:11,472 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:21:11,472 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:21:11,473 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:21:12,107 - holdings - WARNING - IVOO: No holdings data available in response.
+2026-03-12 08:21:13,183 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:21:14,289 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:21:15,364 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:21:15,864 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:21:28,127 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:21:28,128 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:21:28,128 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:21:28,826 - holdings - WARNING - IVOO: No holdings data available in response.
+2026-03-12 08:21:30,620 - holdings - WARNING - VIOO: No holdings data available in response.
+2026-03-12 08:21:32,067 - holdings - WARNING - SPY: No holdings data available in response.
+2026-03-12 08:21:33,396 - holdings - WARNING - VOO: No holdings data available in response.
+2026-03-12 08:21:33,897 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings
+2026-03-12 08:26:27,683 - holdings - INFO - Starting ETF holdings scraping pipeline
+2026-03-12 08:26:27,684 - holdings - INFO - Starting ETF holdings scraping...
+2026-03-12 08:26:27,684 - holdings - INFO - Fetching holdings for ETFs: ['IVOO', 'VIOO', 'SPY', 'VOO']
+2026-03-12 08:26:28,725 - holdings - INFO - IVOO: Found 365 holdings.
+2026-03-12 08:26:30,306 - holdings - INFO - VIOO: Found 561 holdings.
+2026-03-12 08:26:31,822 - holdings - INFO - SPY: Found 464 holdings.
+2026-03-12 08:26:33,360 - holdings - INFO - VOO: Found 501 holdings.
+2026-03-12 08:26:33,860 - holdings - INFO - ETF holdings scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/holdings

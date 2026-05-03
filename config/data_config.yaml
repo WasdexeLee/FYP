@@ -1,0 +1,146 @@
+# =============================================================================
+# Data Collection and Processing Configuration
+# =============================================================================
+# Centralized parameters for data acquisition, preprocessing, and storage
+# management across the quantitative analysis pipeline.
+
+# =============================================================================
+# ETF and Stock Data Configuration
+# =============================================================================
+etf_data:
+  etf_tickers:
+    - "IVOO" # iShares Core S&P Mid-Cap ETF
+    - "VIOO" # Vanguard S&P Small-Cap 600 ETF
+    - "SPY"  # SPDR S&P 500 ETF
+    - "VOO"  # Vanguard S&P 500 ETF
+  
+  start_date: "2017-01-01"  # Historical data collection start date
+  end_date: "2025-12-13"    # Historical data collection end date
+  
+  interval: "1d"  # Daily trading frequency for market data retrieval
+
+# =============================================================================
+# Macroeconomic Data Configuration
+# =============================================================================
+macro_data:
+  fred_api_key: '2b1da291091e72d46589457f0d6e713a'
+  # NOTE: API credentials should be migrated to environment variables for production deployments.
+
+  start_date: "1800-01-01"  # Historical data collection start date
+  end_date: "2025-12-13"    # Historical data collection end date
+
+  # Economic indicators mapped to their expected update frequencies.
+  # Format: series_id: frequency_code (d=daily, w=weekly, m=monthly, q=quarterly, a=annual)
+  indicators:
+    'DFF': 'd'  
+    'MORTGAGE30US': 'w'
+    'M2SL': 'm'
+    'DGS10': 'd'
+    'CPIAUCSL': 'm'
+    'BAMLH0A0HYM2': 'd'
+    'UNRATE': 'm'
+    'RRPONTSYD': 'd'
+    'T10Y3M': 'd'
+    'GDP': 'q'
+    'GDPC1': 'q'
+    'WALCL': 'w'
+    'SP500': 'd'
+    'MSPUS': 'q'
+    'SOFR': 'd'
+    'T10YIE': 'd'
+    'CSUSHPISA': 'm'
+    'GFDEBTN': 'q'
+    'SAHMREALTIME': 'm'
+    'GFDEGDQ188S': 'q'
+    'FPCPITOTLZGUSA': 'a'
+    'MEHOINUSA672N': 'a'
+    'DRCCLACBS': 'q'
+    'PAYEMS': 'm'
+    'CIVPART': 'm'
+    'ASPUS': 'q'
+    'MTSDS133FMS': 'm'
+    'DCOILWTICO': 'd'
+    'TOTALSA': 'm'
+    'CCLACBW027SBOG': 'w'
+
+# =============================================================================
+# Preprocessing Configuration
+# =============================================================================
+preprocessing:
+  win_lower_tail: 0.01  # Lower bound percentile for winsorization to mitigate outlier impact
+  win_upper_tail: 0.01  # Upper bound percentile for winsorization to mitigate outlier impact
+
+  lasso_features_count: 10  # Maximum number of features retained after LASSO selection
+  lasso_alpha: 0.01  # Regularization strength parameter for LASSO feature selection
+  
+  # Data splitting proportions. Ratios sum to 1.0.
+  # NOTE: Original ratios were adjusted to account for sparse historical trading data in certain ETFs.
+  train_ratio: 0.677  
+  val_ratio: 0.209   
+  test_ratio: 0.114
+  # train_ratio: 0.821  # 69.79 percent relative
+  # val_ratio: 0.117    # 20.06 percent relative
+  # test_ratio: 0.062   # 10.15 percent relative
+  
+  rsi_period: 14        # Lookback period for Relative Strength Index calculation
+  sma_short_period: 5   # Lookback period for short-term Simple Moving Average
+  sma_long_period: 10   # Lookback period for long-term Simple Moving Average
+  
+  save_intermediate_steps: true  # Enable persistent storage of intermediate pipeline outputs for debugging
+
+  input_window: 30      # Sequence length for model input features
+  output_window: 7      # Sequence length for prediction targets
+
+# =============================================================================
+# Financial News Data Configuration
+# =============================================================================
+financial_news:
+  fmp_api_key: "bHgDpF44x7fYeTGzq2ZlRMokgPCHTQgA"
+  massive_api_key: "0bwbkWNGxOyuUMLdvMZaEm_9z55FpJv6"
+  alpha_vantage_api_key: "L9MJUNUHAG4DFLP9"
+  # NOTE: API credentials should be migrated to environment variables for production deployments.
+  
+  start_date: "2023-05-21T00:00:00Z"
+  end_date: "2023-11-30T23:59:59Z"  # End timestamp for the initial news collection window
+  # start_date: "2025-12-19T17:10:01Z"
+  # end_date: "2025-12-31T23:59:59Z"  # Reserved for future incremental collection cycles
+
+# =============================================================================
+# Data Storage Configuration
+# =============================================================================
+storage:
+  raw:
+    etf_data_path: "data/raw/etf_data.csv"
+    macro_data_path: "data/raw/macro_data.csv"
+    news_data_path: "data/raw/financial_news.jsonl"
+    holdings_dir: "data/raw/holdings"
+
+    news_kg_data_path: "data/raw/news/2010-2016.jsonl"
+    news_pre_2024_data_path: "data/raw/news/2017-2023.jsonl"
+    news_post_2024_data_path: "data/raw/news/2024+.jsonl"
+    news_p_full_data_path: "data/raw/news/2024+_full.jsonl"
+
+  processed_dirs:
+    etf_features: "data/processed/etf_features"
+    macro_features: "data/processed/macro_features"
+    combined_features: "data/processed/combined_features"
+    sent_features: "data/processed/sent_features"
+    other_features: "data/processed/other_features"
+
+  kg:
+    ner_path: "data/processed/kg/ner.jsonl"
+    entity_registry_path: 'data/processed/kg/entity_registry.jsonl'
+    re_path: "data/processed/kg/re.jsonl"
+  
+  input_dir: "data/final/input"
+  output_dir: "data/final/output"
+
+  fin_holdings_dir: "data/final/holdings"
+  sentiment_dir: "data/final/sent_features"
+  
+  logs_dir: "logs"
+
+  data_dir: 'data'
+  data_archival_dir: 'data_archival'
+
+  scaler_dir: "config/scaler"

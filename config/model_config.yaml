@@ -1,0 +1,81 @@
+# =============================================================================
+# Model Configuration
+# =============================================================================
+# Defines hyperparameters, dataset specifications, and storage paths for base LSTM
+# and temporal pattern attention LSTM models used in stock price prediction.
+
+# =============================================================================
+# Dataset Configuration
+# =============================================================================
+
+dataset:  
+  timestep: 30  # Defines the lookback window to capture sufficient temporal dependencies.
+
+  ori_input_size: 24  # Base feature count prior to preprocessing adjustments.
+  input_size: 18  # Final feature count after removing day-of-week encoding to reduce noise.
+  enhanced_input_size: 19  # Feature count after applying additional engineering techniques.
+  output_size: 7   # Forecast horizon set to seven days for medium-term stock price prediction.
+
+  batch_size: 64  # Standard batch size to balance gradient stability and memory usage.
+  test_batch_size: 32  # Reduced batch size to minimize memory consumption during evaluation.
+  
+# =============================================================================
+# Base LSTM Model Configuration
+# =============================================================================
+
+lstm:
+  # epochs: 1
+  epochs: 100  # Maximum training iterations before termination.
+
+  hidden_unit: 64  # Capacity of the recurrent layer to learn sequential patterns.
+  dropout: 0.2     # Mitigates overfitting by randomly deactivating neurons during training.
+
+  initial_lr: 0.001  # Starting learning rate for stable initial convergence.
+  weight_decay: 0.001  # Regularization term to penalize large weights and prevent overfitting.
+
+  early_stopping_patience: 15  # Halts training if validation loss does not improve for fifteen epochs.
+  reduce_lr_factor: 0.4  # Multiplies learning rate by this value when plateau is detected.
+  reduce_lr_patience: 15  # Epochs to wait before reducing learning rate due to stagnation.
+
+# =============================================================================
+# Temporal Pattern Attention LSTM Configuration
+# =============================================================================
+
+tpa_lstm:
+  epochs: 100  # Maximum training iterations before termination.
+  # epochs: 1
+
+  hidden_unit: 256      # Provides sufficient capacity to model complex multi-variable interactions.
+  conv_channels: 32     # Extracts localized temporal patterns across individual features.
+  kernel_sizes: [3,7,14] # Captures dependencies at multiple temporal resolutions simultaneously.
+  attn_dim: 32          # Reduces computational overhead while preserving attention expressiveness.
+  dropout: 0.2          # Prevents overfitting during training of the deeper network.
+
+  initial_lr: 0.007     # Accelerates convergence for models with attention mechanisms.
+  weight_decay: 0.001   # Controls weight magnitude to improve generalization.
+
+  early_stopping_patience: 15  # Stops training when validation metrics stagnate.
+  reduce_lr_factor: 0.4        # Scales down learning rate to escape local minima.
+  reduce_lr_patience: 5        # Applies learning rate adjustments more frequently due to faster training dynamics.
+
+# =============================================================================
+# Data and Model Storage Configuration
+# =============================================================================
+
+storage:
+  input_dir: "data/final/input"    # Source location for preprocessed training and testing data.
+  output_dir: "data/final/output"  # Destination for model predictions and evaluation results.
+
+  logs_dir: "logs"                 # Stores training history, loss curves, and performance metrics.
+
+  models_dir:
+    base_lstm: "models/base_lstm"              # Stores weights for standard LSTM baseline.
+    base_tpa_lstm: "models/base_tpa_lstm"      # Stores weights for attention-enhanced baseline.
+
+    e_pr_lstm: "models/e_pr_lstm"              # Stores weights for enhanced LSTM with price return features.
+    e_pr_tpa_lstm: "models/e_pr_tpa_lstm"      # Stores weights for attention model with price return features.
+
+    e_hyb_lstm: "models/e_hyb_lstm"            # Stores weights for enhanced LSTM with hybrid feature set.
+    e_hyb_tpa_lstm: "models/e_hyb_tpa_lstm"    # Stores weights for attention model with hybrid features.
+
+  scaler_dir: "config/scaler"  # Persists feature scaling parameters for consistent inference.

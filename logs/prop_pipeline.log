@@ -1,0 +1,175 @@
+2026-04-21 04:14:26,596 - __main__ - ERROR - Pipeline failed: (PowerIterationFailedConvergence(...), 'power iteration failed to converge within 2000 iterations')
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 106, in main
+    _run_propagation_pipeline(config, logger)
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 261, in _run_propagation_pipeline
+    propagated_scores = propagator.propagate(
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FYP Short/src/data/propagation/algo_page_rank.py", line 54, in propagate
+    raw_scores = self._run_propagation(nx_graph, node_features, source_nodes)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/FYP Short/src/data/propagation/algo_page_rank.py", line 95, in _run_propagation
+    scores = nx.pagerank(
+             ^^^^^^^^^^^^
+  File "<class 'networkx.utils.decorators.argmap'> compilation 8", line 3, in argmap_pagerank_5
+    import gzip
+            ^^^^
+  File "/root/.local/lib/python3.11/site-packages/networkx/utils/backends.py", line 551, in _call_if_no_backends_installed
+    return self.orig_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/networkx/algorithms/link_analysis/pagerank_alg.py", line 110, in pagerank
+    return _pagerank_scipy(
+           ^^^^^^^^^^^^^^^^
+  File "/root/.local/lib/python3.11/site-packages/networkx/algorithms/link_analysis/pagerank_alg.py", line 498, in _pagerank_scipy
+    raise nx.PowerIterationFailedConvergence(max_iter)
+networkx.exception.PowerIterationFailedConvergence: (PowerIterationFailedConvergence(...), 'power iteration failed to converge within 2000 iterations')
+2026-04-21 04:17:51,104 - __main__ - INFO - Starting propagation pipeline | method=page_rank
+2026-04-21 04:17:51,112 - __main__ - INFO - Initializing knowledge graph...
+2026-04-21 04:17:54,190 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-21 04:17:54,200 - __main__ - INFO - Target holdings list size: 255
+2026-04-21 04:17:54,209 - __main__ - INFO - Loaded propagation method: page_rank
+2026-04-21 04:18:14,395 - __main__ - INFO - Starting propagation pipeline | method=page_rank
+2026-04-21 04:18:14,403 - __main__ - INFO - Initializing knowledge graph...
+2026-04-21 04:18:17,456 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-21 04:18:17,459 - __main__ - INFO - Target holdings list size: 255
+2026-04-21 04:18:17,468 - __main__ - INFO - Loaded propagation method: page_rank
+2026-04-21 04:43:52,600 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_pr.jsonl
+2026-04-21 04:43:52,641 - __main__ - INFO - Pipeline completed successfully
+2026-04-21 04:49:22,708 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-21 04:49:22,716 - __main__ - INFO - Initializing knowledge graph...
+2026-04-21 04:49:25,716 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-21 04:49:25,719 - __main__ - INFO - Target holdings list size: 255
+2026-04-21 04:49:25,719 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-21 05:15:58,859 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_hyb.jsonl
+2026-04-21 05:15:58,929 - __main__ - INFO - Pipeline completed successfully
+2026-04-21 15:24:56,859 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-21 15:24:56,869 - __main__ - INFO - Initializing knowledge graph...
+2026-04-21 15:24:59,386 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-21 15:24:59,395 - __main__ - INFO - Target holdings list size: 255
+2026-04-21 15:24:59,396 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-21 15:28:09,206 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_hyb.jsonl
+2026-04-21 15:28:09,236 - __main__ - INFO - Pipeline completed successfully
+2026-04-21 15:29:02,552 - __main__ - INFO - Starting propagation pipeline | method=page_rank
+2026-04-21 15:29:02,559 - __main__ - INFO - Initializing knowledge graph...
+2026-04-21 15:29:05,110 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-21 15:29:05,113 - __main__ - INFO - Target holdings list size: 255
+2026-04-21 15:29:05,136 - __main__ - INFO - Loaded propagation method: page_rank
+2026-04-21 15:32:02,563 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_pr.jsonl
+2026-04-21 15:32:02,593 - __main__ - INFO - Pipeline completed successfully
+2026-04-23 02:28:22,418 - __main__ - INFO - Starting propagation pipeline | method=page_rank
+2026-04-23 02:28:22,426 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 02:28:25,852 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 02:28:25,863 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 02:28:25,878 - __main__ - INFO - Loaded propagation method: page_rank
+2026-04-23 02:35:33,794 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_pr.jsonl
+2026-04-23 02:35:33,834 - __main__ - INFO - Pipeline completed successfully
+2026-04-23 02:41:29,529 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-23 02:41:29,537 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 02:41:32,700 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 02:41:32,703 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 02:41:32,704 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-23 02:49:05,142 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_hyb.jsonl
+2026-04-23 02:49:05,188 - __main__ - INFO - Pipeline completed successfully
+2026-04-23 02:50:02,106 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-23 02:50:02,114 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 02:50:05,182 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 02:50:05,185 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 02:50:05,186 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-23 04:20:04,152 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_hyb_5.jsonl
+2026-04-23 04:20:04,515 - __main__ - INFO - Pipeline completed successfully
+2026-04-23 13:41:26,882 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-23 13:41:26,889 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 13:41:29,619 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 13:41:29,629 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 13:41:29,629 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-23 13:42:40,018 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-23 13:42:40,025 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 13:42:42,733 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 13:42:42,736 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 13:42:42,736 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-23 13:43:13,266 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-23 13:43:13,273 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 13:43:15,998 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 13:43:16,001 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 13:43:16,001 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-23 13:43:38,942 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-23 13:43:38,948 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 13:43:43,936 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 13:43:43,939 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 13:43:43,939 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-23 13:55:44,525 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_hyb_5.jsonl
+2026-04-23 13:55:44,573 - __main__ - INFO - Pipeline completed successfully
+2026-04-23 13:56:01,756 - __main__ - INFO - Starting propagation pipeline | method=page_rank
+2026-04-23 13:56:01,762 - __main__ - INFO - Initializing knowledge graph...
+2026-04-23 13:56:04,251 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-23 13:56:04,253 - __main__ - INFO - Target holdings list size: 255
+2026-04-23 13:56:04,267 - __main__ - INFO - Loaded propagation method: page_rank
+2026-04-23 14:00:53,973 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_pr.jsonl
+2026-04-23 14:00:54,011 - __main__ - INFO - Pipeline completed successfully
+2026-04-30 12:37:28,865 - __main__ - INFO - Starting propagation pipeline | method=page_rank
+2026-04-30 12:37:28,870 - __main__ - INFO - Initializing knowledge graph...
+2026-04-30 12:37:32,297 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-30 12:37:32,307 - __main__ - INFO - Target holdings list size: 255
+2026-04-30 12:37:32,323 - __main__ - INFO - Loaded propagation method: page_rank
+2026-04-30 12:52:48,290 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_pr.jsonl
+2026-04-30 12:52:48,325 - __main__ - INFO - Pipeline completed successfully
+2026-04-30 13:31:18,773 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-04-30 13:31:18,781 - __main__ - INFO - Initializing knowledge graph...
+2026-04-30 13:31:22,190 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-04-30 13:31:22,193 - __main__ - INFO - Target holdings list size: 255
+2026-04-30 13:31:22,193 - __main__ - INFO - Loaded propagation method: hybrid
+2026-04-30 14:11:30,299 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_hyb_5.jsonl
+2026-04-30 14:11:30,431 - __main__ - INFO - Pipeline completed successfully
+2026-05-03 10:22:00,681 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-05-03 10:22:00,689 - __main__ - INFO - Initializing knowledge graph...
+2026-05-03 10:22:03,930 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-05-03 10:22:03,942 - __main__ - INFO - Target holdings list size: 255
+2026-05-03 10:22:03,942 - __main__ - INFO - Loaded propagation method: hybrid
+2026-05-03 10:24:37,754 - __main__ - ERROR - Pipeline failed: '2023-05-21'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 90, in main
+    _run_propagation_pipeline(config, logger)
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 210, in _run_propagation_pipeline
+    graph.update_daily_triplets(date, tri_infer[date])
+                                      ~~~~~~~~~^^^^^^
+KeyError: '2023-05-21'
+2026-05-03 10:30:21,787 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-05-03 10:30:21,795 - __main__ - INFO - Initializing knowledge graph...
+2026-05-03 10:30:24,637 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-05-03 10:30:24,640 - __main__ - INFO - Target holdings list size: 255
+2026-05-03 10:30:24,640 - __main__ - INFO - Loaded propagation method: hybrid
+2026-05-03 10:32:51,178 - __main__ - ERROR - Pipeline failed: '2023-05-21'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 90, in main
+    _run_propagation_pipeline(config, logger)
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 210, in _run_propagation_pipeline
+    graph.update_daily_triplets(date, tri_infer[date])
+                                      ~~~~~~~~~^^^^^^
+KeyError: '2023-05-21'
+2026-05-03 10:35:10,086 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-05-03 10:35:10,092 - __main__ - INFO - Initializing knowledge graph...
+2026-05-03 10:35:12,926 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-05-03 10:35:12,929 - __main__ - INFO - Target holdings list size: 255
+2026-05-03 10:35:12,930 - __main__ - INFO - Loaded propagation method: hybrid
+2026-05-03 10:37:50,663 - __main__ - ERROR - Pipeline failed: '2023-05-21'
+Traceback (most recent call last):
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 90, in main
+    _run_propagation_pipeline(config, logger)
+  File "/workspace/FYP Short/src/data/propagation/prop_pipeline.py", line 210, in _run_propagation_pipeline
+    if tri_infer[date]:
+       ~~~~~~~~~^^^^^^
+KeyError: '2023-05-21'
+2026-05-03 10:45:56,391 - __main__ - INFO - Starting propagation pipeline | method=hybrid
+2026-05-03 10:45:56,398 - __main__ - INFO - Initializing knowledge graph...
+2026-05-03 10:45:59,231 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-05-03 10:45:59,235 - __main__ - INFO - Target holdings list size: 255
+2026-05-03 10:45:59,235 - __main__ - INFO - Loaded propagation method: hybrid
+2026-05-03 11:11:53,933 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_hyb_5.jsonl
+2026-05-03 11:11:53,989 - __main__ - INFO - Pipeline completed successfully
+2026-05-03 11:33:41,683 - __main__ - INFO - Starting propagation pipeline | method=page_rank
+2026-05-03 11:33:41,692 - __main__ - INFO - Initializing knowledge graph...
+2026-05-03 11:33:44,812 - __main__ - INFO - Graph initialized with 58755 nodes
+2026-05-03 11:33:44,816 - __main__ - INFO - Target holdings list size: 255
+2026-05-03 11:33:44,825 - __main__ - INFO - Loaded propagation method: page_rank
+2026-05-03 11:45:05,622 - __main__ - INFO - Output written to /workspace/FYP Short/data/final/sent_features/sentiment_pr.jsonl
+2026-05-03 11:45:05,664 - __main__ - INFO - Pipeline completed successfully

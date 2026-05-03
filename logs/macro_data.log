@@ -1,0 +1,70 @@
+2026-02-17 04:02:46,229 - macro_data - INFO - Starting macroeconomic data scraping pipeline
+2026-02-17 04:02:46,229 - macro_data - INFO - Retrieving FRED data for series: ['DFF', 'MORTGAGE30US', 'M2SL', 'DGS10', 'CPIAUCSL', 'BAMLH0A0HYM2', 'UNRATE', 'RRPONTSYD', 'T10Y3M', 'GDP', 'GDPC1', 'WALCL', 'SP500', 'MSPUS', 'SOFR', 'T10YIE', 'CSUSHPISA', 'GFDEBTN', 'SAHMREALTIME', 'GFDEGDQ188S', 'FPCPITOTLZGUSA', 'MEHOINUSA672N', 'DRCCLACBS', 'PAYEMS', 'CIVPART', 'ASPUS', 'MTSDS133FMS', 'DCOILWTICO', 'TOTALSA', 'CCLACBW027SBOG'] from 1800-01-01 to 2025-12-13...
+2026-02-17 04:02:48,630 - macro_data - INFO - Successfully retrieved FRED series: DFF with 26160 observations
+2026-02-17 04:02:49,186 - macro_data - INFO - Successfully retrieved FRED series: MORTGAGE30US with 2864 observations
+2026-02-17 04:02:50,205 - macro_data - INFO - Successfully retrieved FRED series: M2SL with 804 observations
+2026-02-17 04:02:51,740 - macro_data - INFO - Successfully retrieved FRED series: DGS10 with 16728 observations
+2026-02-17 04:02:52,263 - macro_data - INFO - Successfully retrieved FRED series: CPIAUCSL with 949 observations
+2026-02-17 04:02:54,572 - macro_data - INFO - Successfully retrieved FRED series: BAMLH0A0HYM2 with 7697 observations
+2026-02-17 04:02:54,967 - macro_data - INFO - Successfully retrieved FRED series: UNRATE with 937 observations
+2026-02-17 04:02:58,511 - macro_data - INFO - Successfully retrieved FRED series: RRPONTSYD with 6006 observations
+2026-02-17 04:02:59,799 - macro_data - INFO - Successfully retrieved FRED series: T10Y3M with 11510 observations
+2026-02-17 04:03:00,143 - macro_data - INFO - Successfully retrieved FRED series: GDP with 319 observations
+2026-02-17 04:03:00,492 - macro_data - INFO - Successfully retrieved FRED series: GDPC1 with 315 observations
+2026-02-17 04:03:00,936 - macro_data - INFO - Successfully retrieved FRED series: WALCL with 1209 observations
+2026-02-17 04:03:01,502 - macro_data - INFO - Successfully retrieved FRED series: SP500 with 2610 observations
+2026-02-17 04:03:01,886 - macro_data - INFO - Successfully retrieved FRED series: MSPUS with 250 observations
+2026-02-17 04:03:02,410 - macro_data - INFO - Successfully retrieved FRED series: SOFR with 2053 observations
+2026-02-17 04:03:03,235 - macro_data - INFO - Successfully retrieved FRED series: T10YIE with 6032 observations
+2026-02-17 04:03:03,598 - macro_data - INFO - Successfully retrieved FRED series: CSUSHPISA with 611 observations
+2026-02-17 04:03:03,969 - macro_data - INFO - Successfully retrieved FRED series: GFDEBTN with 239 observations
+2026-02-17 04:03:04,519 - macro_data - INFO - Successfully retrieved FRED series: SAHMREALTIME with 794 observations
+2026-02-17 04:03:04,842 - macro_data - INFO - Successfully retrieved FRED series: GFDEGDQ188S with 239 observations
+2026-02-17 04:03:05,413 - macro_data - INFO - Successfully retrieved FRED series: FPCPITOTLZGUSA with 65 observations
+2026-02-17 04:03:08,683 - macro_data - INFO - Successfully retrieved FRED series: MEHOINUSA672N with 41 observations
+2026-02-17 04:03:09,033 - macro_data - INFO - Successfully retrieved FRED series: DRCCLACBS with 139 observations
+2026-02-17 04:03:09,457 - macro_data - INFO - Successfully retrieved FRED series: PAYEMS with 1045 observations
+2026-02-17 04:03:10,213 - macro_data - INFO - Successfully retrieved FRED series: CIVPART with 937 observations
+2026-02-17 04:03:10,580 - macro_data - INFO - Successfully retrieved FRED series: ASPUS with 250 observations
+2026-02-17 04:03:10,935 - macro_data - INFO - Successfully retrieved FRED series: MTSDS133FMS with 544 observations
+2026-02-17 04:03:12,079 - macro_data - INFO - Successfully retrieved FRED series: DCOILWTICO with 10463 observations
+2026-02-17 04:03:12,460 - macro_data - INFO - Successfully retrieved FRED series: TOTALSA with 601 observations
+2026-02-17 04:03:12,923 - macro_data - INFO - Successfully retrieved FRED series: CCLACBW027SBOG with 1337 observations
+2026-02-17 04:03:13,000 - macro_data - INFO - Retrieved macroeconomic data with shape: (26347, 30)
+2026-02-17 04:03:13,222 - macro_data - INFO - Saved macroeconomic data to /workspace/FYP Short/data/raw/macro_data.csv
+2026-02-17 04:03:13,223 - macro_data - INFO - Macroeconomic data scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/macro_data.csv
+2026-02-21 08:10:56,759 - macro_data - INFO - Starting macroeconomic data scraping pipeline
+2026-02-21 08:10:56,759 - macro_data - INFO - Retrieving FRED data for series: ['DFF', 'MORTGAGE30US', 'M2SL', 'DGS10', 'CPIAUCSL', 'BAMLH0A0HYM2', 'UNRATE', 'RRPONTSYD', 'T10Y3M', 'GDP', 'GDPC1', 'WALCL', 'SP500', 'MSPUS', 'SOFR', 'T10YIE', 'CSUSHPISA', 'GFDEBTN', 'SAHMREALTIME', 'GFDEGDQ188S', 'FPCPITOTLZGUSA', 'MEHOINUSA672N', 'DRCCLACBS', 'PAYEMS', 'CIVPART', 'ASPUS', 'MTSDS133FMS', 'DCOILWTICO', 'TOTALSA', 'CCLACBW027SBOG'] from 1800-01-01 to 2025-12-13...
+2026-02-21 08:10:59,055 - macro_data - INFO - Successfully retrieved FRED series: DFF with 26167 observations
+2026-02-21 08:10:59,760 - macro_data - INFO - Successfully retrieved FRED series: MORTGAGE30US with 2865 observations
+2026-02-21 08:11:00,452 - macro_data - INFO - Successfully retrieved FRED series: M2SL with 804 observations
+2026-02-21 08:11:02,227 - macro_data - INFO - Successfully retrieved FRED series: DGS10 with 16733 observations
+2026-02-21 08:11:02,730 - macro_data - INFO - Successfully retrieved FRED series: CPIAUCSL with 949 observations
+2026-02-21 08:11:03,787 - macro_data - INFO - Successfully retrieved FRED series: BAMLH0A0HYM2 with 7702 observations
+2026-02-21 08:11:04,417 - macro_data - INFO - Successfully retrieved FRED series: UNRATE with 937 observations
+2026-02-21 08:11:05,330 - macro_data - INFO - Successfully retrieved FRED series: RRPONTSYD with 6011 observations
+2026-02-21 08:11:06,609 - macro_data - INFO - Successfully retrieved FRED series: T10Y3M with 11515 observations
+2026-02-21 08:11:09,963 - macro_data - INFO - Successfully retrieved FRED series: GDP with 320 observations
+2026-02-21 08:11:10,392 - macro_data - INFO - Successfully retrieved FRED series: GDPC1 with 316 observations
+2026-02-21 08:11:10,966 - macro_data - INFO - Successfully retrieved FRED series: WALCL with 1210 observations
+2026-02-21 08:11:11,646 - macro_data - INFO - Successfully retrieved FRED series: SP500 with 2610 observations
+2026-02-21 08:11:12,010 - macro_data - INFO - Successfully retrieved FRED series: MSPUS with 252 observations
+2026-02-21 08:11:12,621 - macro_data - INFO - Successfully retrieved FRED series: SOFR with 2058 observations
+2026-02-21 08:11:13,424 - macro_data - INFO - Successfully retrieved FRED series: T10YIE with 6037 observations
+2026-02-21 08:11:13,875 - macro_data - INFO - Successfully retrieved FRED series: CSUSHPISA with 611 observations
+2026-02-21 08:11:14,240 - macro_data - INFO - Successfully retrieved FRED series: GFDEBTN with 239 observations
+2026-02-21 08:11:14,659 - macro_data - INFO - Successfully retrieved FRED series: SAHMREALTIME with 794 observations
+2026-02-21 08:11:18,165 - macro_data - INFO - Successfully retrieved FRED series: GFDEGDQ188S with 239 observations
+2026-02-21 08:11:19,575 - macro_data - INFO - Successfully retrieved FRED series: FPCPITOTLZGUSA with 65 observations
+2026-02-21 08:11:19,961 - macro_data - INFO - Successfully retrieved FRED series: MEHOINUSA672N with 41 observations
+2026-02-21 08:11:20,481 - macro_data - INFO - Successfully retrieved FRED series: DRCCLACBS with 139 observations
+2026-02-21 08:11:21,348 - macro_data - INFO - Successfully retrieved FRED series: PAYEMS with 1045 observations
+2026-02-21 08:11:21,813 - macro_data - INFO - Successfully retrieved FRED series: CIVPART with 937 observations
+2026-02-21 08:11:22,274 - macro_data - INFO - Successfully retrieved FRED series: ASPUS with 252 observations
+2026-02-21 08:11:22,742 - macro_data - INFO - Successfully retrieved FRED series: MTSDS133FMS with 544 observations
+2026-02-21 08:11:23,969 - macro_data - INFO - Successfully retrieved FRED series: DCOILWTICO with 10469 observations
+2026-02-21 08:11:24,412 - macro_data - INFO - Successfully retrieved FRED series: TOTALSA with 601 observations
+2026-02-21 08:11:24,981 - macro_data - INFO - Successfully retrieved FRED series: CCLACBW027SBOG with 1338 observations
+2026-02-21 08:11:25,072 - macro_data - INFO - Retrieved macroeconomic data with shape: (26354, 30)
+2026-02-21 08:11:25,325 - macro_data - INFO - Saved macroeconomic data to /workspace/FYP Short/data/raw/macro_data.csv
+2026-02-21 08:11:25,325 - macro_data - INFO - Macroeconomic data scraping pipeline completed. Output saved to: /workspace/FYP Short/data/raw/macro_data.csv

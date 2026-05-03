@@ -1,0 +1,240 @@
+2026-03-12 10:31:34,351 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:31:34,351 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/logs
+2026-03-12 10:31:34,351 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/logs
+2026-03-12 10:31:34,351 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:31:34,352 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:31:34,353 - data_archiver - INFO - Created archival directory: /workspace/FYP Short/testing
+2026-03-12 10:31:34,355 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/baseline_lstm.log
+2026-03-12 10:32:18,656 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:32:18,657 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/logs
+2026-03-12 10:32:18,657 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/logs
+2026-03-12 10:32:18,657 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:32:18,657 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:32:18,660 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:32:18,662 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/baseline_lstm.log
+2026-03-12 10:32:18,681 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/baseline_tpa_lstm.log
+2026-03-12 10:32:18,698 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/data_archiver.log
+2026-03-12 10:32:18,713 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/etf_data.log
+2026-03-12 10:32:18,731 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/financial_news.log
+2026-03-12 10:32:18,740 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/holdings.log
+2026-03-12 10:32:18,759 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/kg_constructor.log
+2026-03-12 10:32:18,777 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/macro_data.log
+2026-03-12 10:32:18,794 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/main_preprocessor.log
+2026-03-12 10:32:18,814 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/model_orchestrator.log
+2026-03-12 10:32:18,835 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/parquet_parser.log
+2026-03-12 10:32:18,843 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/preprocessor.log
+2026-03-12 10:32:18,871 - data_archiver - INFO - Successfully archived 12 items from /workspace/FYP Short/logs
+2026-03-12 10:32:18,871 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/testing
+2026-03-12 10:33:19,870 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:33:19,870 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/logs
+2026-03-12 10:33:19,870 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/logs
+2026-03-12 10:33:19,871 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:33:19,871 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:33:19,907 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:33:28,385 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:33:28,385 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/logs
+2026-03-12 10:33:28,386 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/logs
+2026-03-12 10:33:28,386 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:33:28,386 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:33:28,389 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:33:59,310 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:33:59,311 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/logs
+2026-03-12 10:33:59,311 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/logs
+2026-03-12 10:33:59,311 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:33:59,311 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:33:59,314 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:33:59,316 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/baseline_lstm.log
+2026-03-12 10:33:59,324 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/baseline_tpa_lstm.log
+2026-03-12 10:33:59,332 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/data_archiver.log
+2026-03-12 10:33:59,347 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/etf_data.log
+2026-03-12 10:33:59,355 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/financial_news.log
+2026-03-12 10:33:59,363 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/holdings.log
+2026-03-12 10:33:59,371 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/kg_constructor.log
+2026-03-12 10:33:59,380 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/macro_data.log
+2026-03-12 10:33:59,389 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/main_preprocessor.log
+2026-03-12 10:33:59,405 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/model_orchestrator.log
+2026-03-12 10:33:59,417 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/parquet_parser.log
+2026-03-12 10:33:59,426 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/preprocessor.log
+2026-03-12 10:33:59,442 - data_archiver - INFO - Successfully archived 12 items from /workspace/FYP Short/logs
+2026-03-12 10:33:59,442 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/testing
+2026-03-12 10:34:00,677 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:34:00,677 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/logs
+2026-03-12 10:34:00,677 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/logs
+2026-03-12 10:34:00,678 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:34:00,678 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:34:00,711 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:34:00,714 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/baseline_lstm.log
+2026-03-12 10:34:00,723 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/baseline_tpa_lstm.log
+2026-03-12 10:34:00,732 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/data_archiver.log
+2026-03-12 10:34:00,749 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/etf_data.log
+2026-03-12 10:34:00,759 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/financial_news.log
+2026-03-12 10:34:00,768 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/holdings.log
+2026-03-12 10:34:00,778 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/kg_constructor.log
+2026-03-12 10:34:00,788 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/macro_data.log
+2026-03-12 10:34:00,798 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/main_preprocessor.log
+2026-03-12 10:34:00,815 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/model_orchestrator.log
+2026-03-12 10:34:00,829 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/parquet_parser.log
+2026-03-12 10:34:00,839 - data_archiver - INFO - Archiving: /workspace/FYP Short/logs/preprocessor.log
+2026-03-12 10:34:00,856 - data_archiver - INFO - Successfully archived 12 items from /workspace/FYP Short/logs
+2026-03-12 10:34:00,856 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/testing
+2026-03-12 10:34:35,994 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:34:35,995 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/data
+2026-03-12 10:34:35,995 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/data
+2026-03-12 10:34:35,995 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:34:35,995 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:34:36,025 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:34:36,027 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/final
+2026-03-12 10:34:40,341 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/processed
+2026-03-12 10:34:42,643 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/raw
+2026-03-12 10:40:35,619 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:40:35,620 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/raw
+2026-03-12 10:40:35,620 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/raw
+2026-03-12 10:40:35,620 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:40:35,620 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:40:35,733 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:40:35,737 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 10:40:35,823 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/holdings
+2026-03-12 10:40:35,890 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 10:40:35,999 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/news
+2026-03-12 10:41:41,980 - data_archiver - INFO - Archive split into 9 parts
+2026-03-12 10:41:41,980 - data_archiver - INFO - Successfully archived 4 items from /workspace/FYP Short/raw
+2026-03-12 10:41:41,980 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/testing
+2026-03-12 10:44:00,756 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:44:00,756 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/raw
+2026-03-12 10:44:00,757 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/raw
+2026-03-12 10:44:00,757 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:44:00,757 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:44:00,846 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:44:00,850 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 10:44:00,929 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/holdings
+2026-03-12 10:44:00,966 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 10:44:01,074 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/news
+2026-03-12 10:44:12,582 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:44:12,582 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/raw
+2026-03-12 10:44:12,582 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/raw
+2026-03-12 10:44:12,583 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:44:12,583 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:44:12,597 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:44:12,601 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 10:44:12,673 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/holdings
+2026-03-12 10:44:12,710 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 10:44:12,813 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/news
+2026-03-12 10:44:31,394 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 10:44:31,395 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/raw
+2026-03-12 10:44:31,395 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/raw
+2026-03-12 10:44:31,395 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 10:44:31,395 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 10:44:31,408 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 10:44:31,411 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 10:44:31,492 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/holdings
+2026-03-12 10:44:31,529 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 10:44:31,633 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/news
+2026-03-12 11:03:55,022 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 11:03:55,022 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/raw
+2026-03-12 11:03:55,022 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/raw
+2026-03-12 11:03:55,023 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 11:03:55,023 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 11:03:55,035 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 11:03:55,038 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 11:03:55,038 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 11:03:55,119 - data_archiver - INFO - Successfully created split archive for etf_data
+2026-03-12 11:03:55,122 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/holdings
+2026-03-12 11:03:55,122 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/holdings
+2026-03-12 11:03:55,178 - data_archiver - INFO - Successfully created split archive for holdings
+2026-03-12 11:03:55,179 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 11:03:55,179 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 11:03:55,283 - data_archiver - INFO - Successfully created split archive for macro_data
+2026-03-12 11:03:55,285 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/news
+2026-03-12 11:03:55,286 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/news
+2026-03-12 11:04:46,517 - data_archiver - INFO - Successfully created split archive for news
+2026-03-12 11:04:46,517 - data_archiver - INFO - Successfully archived 4 items from /workspace/FYP Short/raw
+2026-03-12 11:04:46,517 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/testing
+2026-03-12 11:08:12,359 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 11:08:12,360 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/raw
+2026-03-12 11:08:12,360 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/raw
+2026-03-12 11:08:12,360 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 11:08:12,360 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 11:08:12,434 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 11:08:12,438 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 11:08:12,438 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 11:08:12,517 - data_archiver - INFO - Successfully created split archive for etf_data
+2026-03-12 11:08:12,520 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/holdings
+2026-03-12 11:08:12,520 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/holdings
+2026-03-12 11:08:12,574 - data_archiver - INFO - Successfully created split archive for holdings
+2026-03-12 11:08:12,575 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 11:08:12,575 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 11:08:12,675 - data_archiver - INFO - Successfully created split archive for macro_data
+2026-03-12 11:08:12,678 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/news
+2026-03-12 11:08:12,678 - data_archiver - INFO - Creating split archive for: /workspace/FYP Short/raw/news
+2026-03-12 11:15:00,360 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 11:15:00,360 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/raw
+2026-03-12 11:15:00,360 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/raw
+2026-03-12 11:15:00,360 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/testing
+2026-03-12 11:15:00,361 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/testing
+2026-03-12 11:15:00,372 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-12 11:15:00,376 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/etf_data.csv
+2026-03-12 11:15:00,457 - data_archiver - INFO - Successfully created split archive: etf_data
+2026-03-12 11:15:00,460 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/holdings
+2026-03-12 11:15:00,511 - data_archiver - INFO - Successfully created split archive: holdings
+2026-03-12 11:15:00,513 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/macro_data.csv
+2026-03-12 11:15:00,613 - data_archiver - INFO - Successfully created split archive: macro_data
+2026-03-12 11:15:00,616 - data_archiver - INFO - Archiving: /workspace/FYP Short/raw/news
+2026-03-12 11:15:53,519 - data_archiver - INFO - Successfully created split archive: news
+2026-03-12 11:15:53,519 - data_archiver - INFO - Successfully archived 4 items from /workspace/FYP Short/raw
+2026-03-12 11:15:53,520 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/testing
+2026-03-12 11:20:30,334 - data_archiver - INFO - Starting data archival pipeline
+2026-03-12 11:20:30,334 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/data
+2026-03-12 11:20:30,334 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/data
+2026-03-12 11:20:30,335 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/data_archival
+2026-03-12 11:20:30,335 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/data_archival
+2026-03-12 11:20:30,336 - data_archiver - INFO - Created archival directory: /workspace/FYP Short/data_archival
+2026-03-12 11:20:30,341 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/final
+2026-03-12 11:20:32,429 - data_archiver - INFO - Successfully created split archive: final
+2026-03-12 11:20:32,431 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/processed
+2026-03-12 11:20:34,095 - data_archiver - INFO - Successfully created split archive: processed
+2026-03-12 11:20:34,097 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/raw
+2026-03-12 11:21:42,371 - data_archiver - INFO - Successfully created split archive: raw
+2026-03-12 11:21:42,372 - data_archiver - INFO - Successfully archived 3 items from /workspace/FYP Short/data
+2026-03-12 11:21:42,372 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/data_archival
+2026-03-25 10:19:35,610 - data_archiver - INFO - Starting data archival pipeline
+2026-03-25 10:19:35,610 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/data
+2026-03-25 10:19:35,610 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/data
+2026-03-25 10:19:35,611 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/data_archival
+2026-03-25 10:19:35,611 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/data_archival
+2026-03-25 10:19:35,644 - data_archiver - INFO - Archival directory cleared successfully
+2026-03-25 10:19:35,649 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/final
+2026-03-25 10:19:37,681 - data_archiver - INFO - Successfully created split archive: final
+2026-03-25 10:19:37,683 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/processed
+2026-03-25 10:19:39,752 - data_archiver - INFO - Successfully created split archive: processed
+2026-03-25 10:19:39,755 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/raw
+2026-03-25 10:21:10,457 - data_archiver - INFO - Successfully created split archive: raw
+2026-03-25 10:21:10,458 - data_archiver - INFO - Successfully archived 3 items from /workspace/FYP Short/data
+2026-03-25 10:21:10,458 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/data_archival
+2026-04-11 20:18:08,820 - data_archiver - INFO - Starting data archival pipeline
+2026-04-11 20:18:08,820 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/data
+2026-04-11 20:18:08,820 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/data
+2026-04-11 20:18:08,821 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/data_archival
+2026-04-11 20:18:08,821 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/data_archival
+2026-04-11 20:18:08,849 - data_archiver - INFO - Archival directory cleared successfully
+2026-04-11 20:18:08,852 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/final
+2026-04-11 20:18:10,645 - data_archiver - INFO - Successfully created split archive: final
+2026-04-11 20:18:10,647 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/processed
+2026-04-11 20:18:12,930 - data_archiver - INFO - Successfully created split archive: processed
+2026-04-11 20:18:12,932 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/raw
+2026-04-11 20:19:41,784 - data_archiver - INFO - Successfully created split archive: raw
+2026-04-11 20:19:41,784 - data_archiver - INFO - Successfully archived 3 items from /workspace/FYP Short/data
+2026-04-11 20:19:41,784 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/data_archival
+2026-04-23 14:43:03,161 - data_archiver - INFO - Starting data archival pipeline
+2026-04-23 14:43:03,162 - data_archiver - INFO - Starting archival for directory: /workspace/FYP Short/data
+2026-04-23 14:43:03,162 - data_archiver - INFO - Starting archival process for directory: /workspace/FYP Short/data
+2026-04-23 14:43:03,162 - data_archiver - INFO - Archives will be saved to: /workspace/FYP Short/data_archival
+2026-04-23 14:43:03,162 - data_archiver - INFO - Clearing archival directory: /workspace/FYP Short/data_archival
+2026-04-23 14:43:03,193 - data_archiver - INFO - Archival directory cleared successfully
+2026-04-23 14:43:03,198 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/final
+2026-04-23 14:43:09,027 - data_archiver - INFO - Successfully created split archive: final
+2026-04-23 14:43:09,030 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/processed
+2026-04-23 14:43:11,820 - data_archiver - INFO - Successfully created split archive: processed
+2026-04-23 14:43:11,823 - data_archiver - INFO - Archiving: /workspace/FYP Short/data/raw
+2026-04-23 14:44:54,373 - data_archiver - INFO - Successfully created split archive: raw
+2026-04-23 14:44:54,373 - data_archiver - INFO - Successfully archived 3 items from /workspace/FYP Short/data
+2026-04-23 14:44:54,373 - data_archiver - INFO - Data archival pipeline completed. Archives saved to: /workspace/FYP Short/data_archival

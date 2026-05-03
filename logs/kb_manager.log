@@ -1,0 +1,683 @@
+2026-04-09 15:04:16,545 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-09 15:04:16,549 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-09 15:04:19,228 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-09 15:04:21,885 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-09 15:05:33,800 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-09 15:05:33,804 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-09 15:05:36,490 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-09 15:05:39,192 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-09 15:05:41,985 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-09 15:05:44,802 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-09 15:05:46,766 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-09 15:05:46,767 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-09 15:05:47,722 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-09 15:05:48,588 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-09 15:05:49,430 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-09 15:05:50,331 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-09 15:05:51,220 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-09 15:05:52,494 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-09 15:05:53,471 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-09 15:05:54,357 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-09 15:05:54,532 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-09 15:05:54,548 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-09 15:05:54,548 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-09 15:05:54,548 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-09 17:13:51,060 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-09 17:13:51,065 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-09 17:13:53,720 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-09 17:13:56,290 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-09 17:13:58,844 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-09 17:14:01,322 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-09 17:14:03,145 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-09 17:14:03,146 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-09 17:14:04,103 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-09 17:14:04,991 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-09 17:14:05,862 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-09 17:14:07,014 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-09 17:14:07,900 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-09 17:14:09,057 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-09 17:14:09,931 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-09 17:14:10,778 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-09 17:14:10,985 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-09 17:14:11,008 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-09 17:14:11,009 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-09 17:14:11,009 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 00:55:58,306 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 00:55:58,310 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 00:56:00,554 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 00:56:02,842 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 00:56:05,175 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 00:56:07,481 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 00:56:11,954 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 00:56:11,954 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 00:56:12,806 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 00:56:13,597 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 00:56:14,382 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 00:56:15,210 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 00:56:15,991 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 00:56:17,022 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 00:56:17,849 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 00:56:18,607 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 00:56:18,773 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 00:56:18,788 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 00:56:18,788 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 00:56:18,788 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 03:11:16,446 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 03:11:16,450 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 03:11:18,574 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 03:12:58,404 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 03:12:58,408 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 03:13:00,499 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 03:13:02,619 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 03:13:04,787 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 03:13:06,852 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 03:13:08,284 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 03:13:08,284 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 03:13:09,022 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 03:13:09,694 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 03:13:10,364 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 03:13:11,075 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 03:13:11,755 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 03:13:12,671 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 03:13:13,395 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 03:13:14,035 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 03:13:14,181 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 03:13:14,195 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 03:13:14,195 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 03:13:14,195 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 04:28:37,901 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 04:28:37,905 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 04:28:40,052 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 04:28:42,225 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 04:28:48,086 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 04:28:50,238 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 04:28:51,709 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 04:28:51,709 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 04:28:52,451 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 04:28:53,127 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 04:28:53,818 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 04:28:54,540 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 04:28:55,248 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 04:28:56,168 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 04:28:56,886 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 04:28:57,540 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 04:28:57,679 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 04:28:57,692 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 04:28:57,693 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 04:28:57,693 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 04:29:53,720 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 04:29:53,724 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 04:29:59,443 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 04:30:01,571 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 04:30:03,858 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 04:30:06,028 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 04:30:07,506 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 04:30:07,506 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 04:30:08,261 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 04:30:08,964 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 04:30:09,661 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 04:30:10,379 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 04:30:11,070 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 04:30:11,998 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 04:30:12,731 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 04:30:13,391 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 04:30:13,534 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 04:30:13,548 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 04:30:13,548 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 04:30:13,548 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 04:31:00,451 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 04:31:00,455 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 04:31:02,678 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 04:31:04,912 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 04:31:10,798 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 04:31:13,015 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 04:31:14,556 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 04:31:14,556 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 04:31:15,325 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 04:31:16,067 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 04:31:16,756 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 04:31:17,498 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 04:31:18,202 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 04:31:19,150 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 04:31:19,894 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 04:31:20,566 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 04:31:20,712 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 04:31:20,727 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 04:31:20,727 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 04:31:20,727 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 05:45:17,399 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 05:45:17,404 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 05:45:19,846 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 05:45:22,277 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 05:45:24,847 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 05:45:27,259 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 05:45:28,956 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 05:45:28,956 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 05:45:29,799 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 05:45:30,551 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 05:45:31,301 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 05:45:32,108 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 05:45:32,866 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 05:45:33,914 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 05:45:34,720 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 05:45:35,455 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 05:45:35,612 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 05:45:35,627 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 05:45:35,627 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 05:45:35,627 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 05:50:54,542 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 05:50:54,546 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 05:50:56,947 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 05:50:59,373 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 05:51:01,866 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 05:51:04,277 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 05:51:05,912 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 05:51:05,912 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 05:51:06,728 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 05:51:07,480 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 05:51:08,232 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 05:51:09,013 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 05:51:09,761 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 05:51:10,770 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 05:51:11,566 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 05:51:12,295 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 05:51:12,451 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 05:51:12,465 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 05:51:12,466 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 05:51:12,466 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 05:54:02,925 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 05:54:02,929 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 05:54:05,316 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 05:54:07,733 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 05:54:10,270 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 05:54:12,689 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 05:54:14,339 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 05:54:14,340 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 05:54:15,177 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 05:54:15,928 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 05:54:16,689 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 05:54:17,499 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 05:54:18,252 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 05:54:19,274 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 05:54:20,067 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 05:54:20,786 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 05:54:20,937 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 05:54:20,952 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 05:54:20,952 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 05:54:20,952 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 06:42:15,838 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 06:42:15,842 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 06:42:18,400 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 06:42:21,009 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 06:42:23,712 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 06:42:26,251 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 06:42:27,989 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 06:42:27,989 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 06:42:28,801 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 06:42:29,552 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 06:42:30,296 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 06:42:31,071 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 06:42:31,823 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 06:42:32,861 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 06:42:33,684 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 06:42:34,420 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 06:42:34,579 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 06:42:34,594 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 06:42:34,594 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 06:42:34,595 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 06:46:01,707 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 06:46:01,711 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 06:46:04,235 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 06:46:06,762 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 06:46:09,430 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 06:46:11,964 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 06:46:13,670 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 06:46:13,670 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 06:46:14,469 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 06:46:15,194 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 06:46:15,925 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 06:46:16,685 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 06:46:17,406 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 06:46:18,418 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 06:46:19,213 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 06:46:19,947 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 06:46:20,100 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 06:46:20,115 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 06:46:20,115 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 06:46:20,115 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-10 10:15:25,949 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-10 10:15:25,953 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 10:15:28,243 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-10 10:15:30,713 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-10 10:15:33,315 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-10 10:15:35,609 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-10 10:15:37,184 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-10 10:15:37,184 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-10 10:15:37,974 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-10 10:15:38,706 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-10 10:15:39,440 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-10 10:15:40,198 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-10 10:15:40,931 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-10 10:15:41,926 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-10 10:15:42,697 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-10 10:15:43,392 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-10 10:15:43,538 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-10 10:15:43,552 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-10 10:15:43,552 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-10 10:15:43,553 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-11 20:49:47,635 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-11 20:49:47,639 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-11 20:49:49,736 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-11 20:49:51,867 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-11 20:49:54,058 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-11 20:49:56,185 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-11 20:49:57,661 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-11 20:49:57,661 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-11 20:49:58,415 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-11 20:49:59,092 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-11 20:49:59,778 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-11 20:50:00,503 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-11 20:50:01,186 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-11 20:50:02,145 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-11 20:50:02,866 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-11 20:50:03,531 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-11 20:50:03,671 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-11 20:50:03,684 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-11 20:50:03,685 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-11 20:50:03,685 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-11 20:51:05,958 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-11 20:51:05,961 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-11 20:51:08,047 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-11 20:51:10,165 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-11 20:51:12,371 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-11 20:51:14,492 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-11 21:28:08,207 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-11 21:28:08,211 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-11 21:28:10,320 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-11 21:28:12,460 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-11 21:28:14,687 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-11 21:28:16,807 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-11 21:28:18,268 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-11 21:28:18,268 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-11 21:28:19,021 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-11 21:28:19,707 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-11 21:28:20,427 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-11 21:28:21,141 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-11 21:28:21,831 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-11 21:28:22,773 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-11 21:28:23,512 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-11 21:28:24,177 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-11 21:28:24,323 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-11 21:28:24,337 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-11 21:28:24,337 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-11 21:28:24,337 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-11 21:43:42,876 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-11 21:43:42,879 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-11 21:43:45,194 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-11 21:43:47,531 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-11 21:43:49,950 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-11 21:43:52,260 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-11 21:43:53,842 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-11 21:43:53,843 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-11 21:43:54,592 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-11 21:43:55,296 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-11 21:43:55,974 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-11 21:43:56,698 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-11 21:43:57,384 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-11 21:43:58,356 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-11 21:44:02,674 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-11 21:44:03,329 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-11 21:44:03,469 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-11 21:44:03,483 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-11 21:44:03,484 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-11 21:44:03,484 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-11 21:56:59,555 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-11 21:56:59,559 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-11 21:57:01,990 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-11 21:57:04,432 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-11 21:57:10,573 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-11 21:57:12,995 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-11 21:57:14,648 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-11 21:57:14,648 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-11 21:57:15,410 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-11 21:57:16,096 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-11 21:57:16,787 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-11 21:57:17,509 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-11 21:57:18,204 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-11 21:57:19,149 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-11 21:57:19,891 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-11 21:57:20,569 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-11 21:57:20,712 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-11 21:57:20,726 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-11 21:57:20,726 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-11 21:57:20,726 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-11 22:03:14,523 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-11 22:03:14,528 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-11 22:03:16,986 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-11 22:03:19,478 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-11 22:03:22,086 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-11 22:03:24,564 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-11 22:03:26,267 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-11 22:03:26,267 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-11 22:03:27,053 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-11 22:03:27,778 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-11 22:03:28,487 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-11 22:03:29,246 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-11 22:03:29,987 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-11 22:03:30,960 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-11 22:03:31,729 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-11 22:03:32,431 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-11 22:03:32,577 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-11 22:03:32,592 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-11 22:03:32,593 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-11 22:03:32,593 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 13:35:51,414 - data.kg.kb_manager - INFO - Knowledge Base build to Cache Files
+2026-04-20 13:35:51,414 - data.kg.kb_manager - INFO - Starting entity load from entity JSONL: /workspace/FYP Short/data/raw/kb/entity.jsonl
+2026-04-20 13:35:55,566 - data.kg.kb_manager - INFO - Loaded from entity JSONL: /workspace/FYP Short/data/raw/kb/entity.jsonl
+2026-04-20 13:35:59,792 - data.kg.kb_manager - INFO - Entity map wrote to JSONL cache: /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 13:36:03,043 - data.kg.kb_manager - INFO - Alias map wrote to JSONL cache: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 13:53:45,824 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 13:53:45,828 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 13:53:47,976 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 13:53:53,079 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 13:53:55,342 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 13:53:57,480 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 13:53:58,953 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 13:53:58,953 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 13:53:59,693 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 13:54:00,363 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 13:54:01,032 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 13:54:01,739 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 13:54:02,411 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 13:54:03,332 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 13:54:04,052 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 13:54:04,702 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 13:54:04,842 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 13:54:04,855 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 13:54:04,855 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 13:54:04,856 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 13:56:35,062 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 13:56:35,065 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 13:56:37,168 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 13:56:39,292 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 13:56:41,467 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 13:56:43,577 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 13:56:45,021 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 13:56:45,021 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 13:56:45,767 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 13:56:46,448 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 13:56:47,132 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 13:56:47,847 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 13:56:48,543 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 13:56:49,472 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 13:56:50,201 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 13:56:50,858 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 13:56:51,000 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 13:56:51,011 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 13:56:51,012 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 13:56:51,012 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 14:04:57,948 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 14:04:57,952 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 14:05:00,055 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 14:05:02,184 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 14:05:04,391 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 14:05:09,462 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 14:05:10,912 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 14:05:10,912 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 14:05:11,670 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 14:05:12,343 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 14:05:13,028 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 14:05:13,749 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 14:05:14,430 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 14:05:15,374 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 14:05:16,104 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 14:05:16,778 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 14:05:16,922 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 14:05:16,935 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 14:05:16,935 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 14:05:16,935 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 14:13:17,650 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 14:13:17,654 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 14:13:22,697 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 14:13:24,851 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 14:13:27,042 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 14:13:29,171 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 14:13:30,624 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 14:13:30,624 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 14:13:31,385 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 14:13:32,066 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 14:13:32,757 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 14:13:33,477 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 14:13:34,158 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 14:13:35,098 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 14:13:35,833 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 14:13:36,487 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 14:13:36,626 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 14:13:36,640 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 14:13:36,640 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 14:13:36,640 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 14:17:10,747 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 14:17:10,751 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 14:17:13,275 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 14:17:15,828 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 14:17:18,307 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 14:17:20,626 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 14:17:22,221 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 14:17:22,221 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 14:17:22,970 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 14:17:23,646 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 14:17:24,331 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 14:17:25,044 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 14:17:27,727 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 14:17:28,676 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 14:17:29,399 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 14:17:30,053 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 14:17:30,193 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 14:17:30,207 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 14:17:30,207 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 14:17:30,207 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 14:19:28,856 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 14:19:28,860 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 14:19:31,002 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 14:19:33,181 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 14:19:35,447 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 14:20:02,129 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 14:20:02,132 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 14:20:04,289 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 14:20:06,449 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 14:20:08,661 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 14:20:10,778 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 14:20:12,252 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 14:20:12,253 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 14:20:13,008 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 14:20:13,694 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 14:20:14,380 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 14:20:15,082 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 14:20:15,753 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 14:20:16,686 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 14:20:17,419 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 14:20:18,092 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 14:20:18,235 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 14:20:18,248 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 14:20:18,249 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 14:20:18,249 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 14:23:49,432 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 14:23:49,435 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 14:23:54,480 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 14:23:56,627 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 14:23:58,824 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 14:24:00,935 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 14:24:02,375 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 14:24:02,375 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 14:24:03,136 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 14:24:03,830 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 14:24:04,520 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 14:24:05,247 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 14:24:05,932 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 14:24:06,864 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 14:24:07,600 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 14:24:08,286 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 14:24:08,428 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 14:24:08,441 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 14:24:08,441 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 14:24:08,441 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-20 16:48:56,076 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-20 16:48:56,079 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-20 16:48:58,578 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-20 16:49:01,109 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-20 16:49:03,733 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-20 16:49:06,174 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-20 16:49:07,843 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-20 16:49:07,843 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-20 16:49:08,731 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-20 16:49:09,566 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-20 16:49:10,376 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-20 16:49:11,271 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-20 16:49:12,080 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-20 16:49:16,777 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-20 16:49:17,685 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-20 16:49:18,498 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-20 16:49:18,676 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-20 16:49:18,689 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-20 16:49:18,690 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-20 16:49:18,690 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-21 03:40:27,515 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-21 03:40:27,518 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-21 03:40:29,931 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-21 03:40:32,364 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-21 03:40:34,865 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-21 03:40:37,265 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-21 03:40:38,896 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-21 03:40:38,896 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-21 03:40:39,776 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-21 03:40:40,582 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-21 03:40:41,375 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-21 03:40:42,221 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-21 03:40:43,032 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-21 03:40:44,205 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-21 03:40:45,065 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-21 03:40:45,826 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-21 03:40:45,996 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-21 03:40:46,011 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-21 03:40:46,012 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-21 03:40:46,012 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-21 08:13:29,465 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-21 08:13:29,468 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-21 08:13:31,926 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-21 08:13:34,625 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-21 08:13:37,137 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-21 08:13:39,513 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-21 08:13:41,140 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-21 08:13:41,141 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-21 08:13:41,985 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-21 08:13:42,775 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-21 08:13:43,556 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-21 08:13:45,221 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-21 08:13:46,011 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-21 08:13:47,122 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-21 08:13:48,005 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-21 08:13:48,743 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-21 08:13:48,899 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-21 08:13:48,914 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-21 08:13:48,914 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-21 08:13:48,914 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-21 15:18:26,593 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-21 15:18:26,597 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-21 15:18:28,836 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-21 15:18:31,120 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-21 15:18:33,466 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-21 15:18:35,736 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-21 15:18:37,280 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-21 15:18:37,280 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-21 15:18:38,143 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-21 15:18:39,026 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-21 15:18:39,906 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-21 15:18:40,914 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-21 15:18:41,831 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-21 15:18:43,018 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-21 15:18:43,950 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-21 15:18:45,048 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-21 15:18:45,272 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-21 15:18:45,289 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-21 15:18:45,289 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-21 15:18:45,289 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-23 01:48:27,675 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-23 01:48:27,677 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-23 01:48:30,249 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-23 01:48:32,906 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-23 01:48:38,581 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-23 01:48:41,191 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-23 01:48:42,982 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-23 01:48:42,982 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-23 01:48:43,949 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-23 01:48:44,841 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-23 01:48:45,718 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-23 01:48:46,669 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-23 01:48:47,553 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-23 01:48:48,783 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-23 01:48:49,729 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-23 01:48:50,614 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-23 01:48:50,801 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-23 01:48:50,815 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-23 01:48:50,816 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-23 01:48:50,816 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-23 13:23:06,650 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-23 13:23:06,653 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-23 13:23:08,916 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-23 13:23:12,325 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-23 13:23:15,006 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-23 13:23:17,269 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-23 13:23:18,824 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-23 13:23:18,824 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-23 13:23:19,672 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-23 13:23:20,424 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-23 13:23:21,216 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-23 13:23:22,044 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-23 13:23:22,852 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-23 13:23:23,918 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-23 13:23:24,745 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-23 13:23:25,477 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-23 13:23:25,629 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-23 13:23:25,649 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-23 13:23:25,649 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-23 13:23:25,650 - data.kg.kb_manager - INFO - KB loaded: True
+2026-04-30 08:29:54,120 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-04-30 08:29:54,122 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-04-30 08:29:56,534 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-04-30 08:29:59,042 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-04-30 08:30:01,580 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-04-30 08:30:04,078 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-04-30 08:30:05,776 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-04-30 08:30:05,776 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-04-30 08:30:06,706 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-04-30 08:30:07,546 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-04-30 08:30:08,391 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-04-30 08:30:09,309 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-04-30 08:30:10,222 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-04-30 08:30:11,343 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-04-30 08:30:12,284 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-04-30 08:30:13,099 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-04-30 08:30:13,278 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-04-30 08:30:13,292 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-04-30 08:30:13,292 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-04-30 08:30:13,292 - data.kg.kb_manager - INFO - KB loaded: True
+2026-05-03 09:07:48,054 - data.kg.kb_manager - INFO - Loading spaCy KnowledgeBase
+2026-05-03 09:07:48,057 - data.kg.kb_manager - INFO - Loading entity to KB from : /workspace/FYP Short/data/raw/kb/kb_ent_cache.jsonl
+2026-05-03 09:07:50,722 - data.kg.kb_manager - INFO - Loaded 100000 entities
+2026-05-03 09:07:53,408 - data.kg.kb_manager - INFO - Loaded 200000 entities
+2026-05-03 09:07:56,155 - data.kg.kb_manager - INFO - Loaded 300000 entities
+2026-05-03 09:07:58,795 - data.kg.kb_manager - INFO - Loaded 400000 entities
+2026-05-03 09:08:02,629 - data.kg.kb_manager - INFO - Entity loaded to KB
+2026-05-03 09:08:02,630 - data.kg.kb_manager - INFO - Loading aliases to KB from: /workspace/FYP Short/data/raw/kb/kb_alias_cache.jsonl
+2026-05-03 09:08:03,602 - data.kg.kb_manager - INFO - Loaded 100000 aliases
+2026-05-03 09:08:04,537 - data.kg.kb_manager - INFO - Loaded 200000 aliases
+2026-05-03 09:08:05,431 - data.kg.kb_manager - INFO - Loaded 300000 aliases
+2026-05-03 09:08:06,344 - data.kg.kb_manager - INFO - Loaded 400000 aliases
+2026-05-03 09:08:07,214 - data.kg.kb_manager - INFO - Loaded 500000 aliases
+2026-05-03 09:08:08,411 - data.kg.kb_manager - INFO - Loaded 600000 aliases
+2026-05-03 09:08:09,314 - data.kg.kb_manager - INFO - Loaded 700000 aliases
+2026-05-03 09:08:10,138 - data.kg.kb_manager - INFO - Loaded 800000 aliases
+2026-05-03 09:08:10,321 - data.kg.kb_manager - INFO - Loaded 469307 entities into spaCy KB
+2026-05-03 09:08:10,337 - data.kg.kb_manager - INFO - KB Entities: 469307
+2026-05-03 09:08:10,337 - data.kg.kb_manager - INFO - KB Vector dim: 300
+2026-05-03 09:08:10,337 - data.kg.kb_manager - INFO - KB loaded: True

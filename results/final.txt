@@ -1,0 +1,80 @@
+# base lstm
+{
+    "custom_loss": 0.033446554094552994,
+    "mae_return": 0.007242814356421462,
+    "rmse_return": 0.009421478805236106,
+    "directional_accuracy": 0.5455960161842515,
+    "diebold_mariano_pval": None,
+    "decay_ratio": 1.0731544505759778,
+}
+
+# pr lstm
+{
+    "custom_loss": 0.031294405460357666,
+    "mae_return": 0.006815908159459972,
+    "rmse_return": 0.008947877568078048,
+    "directional_accuracy": 0.552443199502023,
+    "diebold_mariano_pval": {
+        "dm_statistic": 5.780358386846935,
+        "p_value": 7.454166173204158e-09,
+        "better_model": "Enhanced LSTM",
+        "mean_loss_diff": 3.103489042787598e-06,
+    },
+    "decay_ratio": 1.0197141173325772,
+}
+
+# hyb lstm
+{
+    "custom_loss": 0.03150065243244171,
+    "mae_return": 0.006854605612579733,
+    "rmse_return": 0.008996486683706279,
+    "directional_accuracy": 0.5508870214752568,
+    "diebold_mariano_pval": {
+        "dm_statistic": 4.315448455787929,
+        "p_value": 1.5927921558356317e-05,
+        "better_model": "Enhanced LSTM",
+        "mean_loss_diff": 2.2312293659975236e-06,
+    },
+    "decay_ratio": 1.0200607211980823,
+}
+
+
+# base tpa lstm
+{
+    "custom_loss": 0.031456176191568375,
+    "mae_return": 0.006842997694562528,
+    "rmse_return": 0.009006736240967041,
+    "directional_accuracy": 0.556178026766262,
+    "diebold_mariano_pval": None,
+    "decay_ratio": 1.019959835784014,
+}
+
+# pr tpa lstm
+{
+    "custom_loss": 0.031130533665418625,
+    "mae_return": 0.006775693842569137,
+    "rmse_return": 0.008903653219013393,
+    "directional_accuracy": 0.5586679116090881,
+    "diebold_mariano_pval": {
+        "dm_statistic": 3.545433274363592,
+        "p_value": 0.0003919682123130208,
+        "better_model": "Enhanced LSTM",
+        "mean_loss_diff": 1.0251184154822202e-06,
+    },
+    "decay_ratio": 1.0242384234406878,
+}
+
+# hyb tpa lstm
+{
+    "custom_loss": 0.031305257230997086,
+    "mae_return": 0.006811505676426315,
+    "rmse_return": 0.008962136032770691,
+    "directional_accuracy": 0.5586679116090881,
+    "diebold_mariano_pval": {
+        "dm_statistic": 5.5597091163369186,
+        "p_value": 2.7022464488268838e-08,
+        "better_model": "Enhanced LSTM",
+        "mean_loss_diff": 1.1385667629290875e-06,
+    },
+    "decay_ratio": 1.029281644530081,
+}

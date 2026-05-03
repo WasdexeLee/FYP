@@ -1,0 +1,183 @@
+2026-02-11 16:22:26,641 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-11 16:22:26,648 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 1 epochs
+2026-02-11 16:22:35,657 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-11 16:22:35,657 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-11 16:24:17,657 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-11 16:24:17,663 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 1 epochs
+2026-02-11 16:24:31,574 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-11 16:24:31,577 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-11 16:25:16,840 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-11 16:25:16,848 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-11 16:28:35,231 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-11 16:28:35,231 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-11 16:48:42,924 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-11 16:48:42,934 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-11 16:54:28,811 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-11 16:54:28,812 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-11 16:56:39,429 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-11 16:56:39,440 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-11 17:04:50,790 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-11 17:04:50,791 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 01:08:22,557 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 01:08:22,564 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 01:11:29,585 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 01:11:29,593 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 01:14:47,101 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 01:14:47,107 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 01:19:10,436 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 01:19:10,436 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 01:25:10,019 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 01:25:10,025 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 01:27:40,092 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 01:27:40,092 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 01:47:08,316 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 01:47:08,322 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 01:48:41,385 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 01:48:41,391 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 1 epochs
+2026-02-12 01:48:50,394 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 01:48:50,395 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 01:54:32,823 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 01:54:32,831 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 1 epochs
+2026-02-12 01:54:46,631 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 01:54:46,631 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 01:55:14,688 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 01:55:14,694 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 01:58:12,920 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 01:58:12,921 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 01:58:19,243 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 01:58:19,243 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:01:04,172 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:01:04,178 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:01:53,415 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:01:53,421 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:06:04,095 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:06:04,095 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:06:44,479 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:06:44,487 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 1 epochs
+2026-02-12 02:06:55,586 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:06:55,586 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:07:46,140 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:07:46,147 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 1 epochs
+2026-02-12 02:08:01,652 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:08:01,653 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:08:46,566 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:08:46,567 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:09:11,683 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:09:11,689 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:09:34,332 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:09:34,339 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:12:32,877 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:12:32,878 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:13:13,079 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:13:13,079 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:17:19,973 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:17:19,978 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:22:41,243 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:22:41,243 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:24:30,760 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:24:30,766 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:25:37,018 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:25:37,025 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:26:23,353 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:26:23,360 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:31:15,363 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:31:15,364 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:32:25,703 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:32:25,704 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:35:28,601 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:35:28,607 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 02:38:47,783 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:38:47,783 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:42:02,780 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:42:02,786 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 1 epochs
+2026-02-12 02:42:19,528 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:42:19,528 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 02:43:34,000 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:43:34,006 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 0 epochs
+2026-02-12 02:43:34,011 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 02:45:43,621 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 02:45:43,622 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 17:36:27,486 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 17:36:27,492 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 0 epochs
+2026-02-12 17:36:27,496 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 17:37:59,862 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 17:37:59,868 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 0 epochs
+2026-02-12 17:37:59,873 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 17:39:40,114 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 17:39:40,115 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 17:41:23,239 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 17:41:23,240 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 17:51:12,754 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 17:51:12,755 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 17:51:46,405 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 17:51:46,406 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:00:11,264 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:00:11,265 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:03:27,711 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:03:27,712 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:04:31,303 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:04:31,304 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:05:28,459 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:05:28,459 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:06:48,978 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:06:48,978 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:08:09,952 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:08:09,953 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:27:42,622 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:27:42,623 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:33:45,386 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:33:45,386 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:34:01,095 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:34:01,096 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:34:55,172 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:34:55,173 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:35:39,223 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:35:39,224 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:44:19,436 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:44:19,437 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:44:59,673 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:44:59,674 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:45:31,793 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:45:31,794 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:45:59,952 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:45:59,952 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:48:59,314 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:48:59,315 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:49:45,489 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:49:45,490 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:53:15,748 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:53:15,748 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 18:57:43,651 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 18:57:43,652 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 19:22:55,360 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 19:22:55,361 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 19:24:36,858 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 19:24:36,858 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 19:27:48,170 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 19:27:48,171 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-12 19:30:14,923 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-12 19:30:14,929 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-12 19:34:43,143 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-12 19:34:43,143 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-13 04:03:36,015 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-13 04:03:36,022 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-13 04:11:18,464 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-13 04:11:18,464 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 04:11:43,796 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-17 04:11:43,797 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 04:13:36,779 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-17 04:13:36,780 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 04:14:13,586 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-17 04:14:13,593 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-17 04:15:16,881 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-17 04:15:16,882 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 17:09:17,288 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-17 17:09:17,289 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-21 08:23:38,776 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-21 08:23:38,782 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-21 08:24:29,601 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-21 08:24:29,601 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-21 08:25:01,179 - models.baseline_lstm - INFO - ETF LSTM model built successfully
+2026-02-21 08:25:01,185 - models.baseline_lstm - INFO - Starting training Baseline LSTM for 100 epochs
+2026-02-21 08:25:47,959 - models.baseline_lstm - INFO - Baseline LSTM training completed
+2026-02-21 08:25:47,959 - models.baseline_lstm - INFO - Baseline LSTM Evaluating model

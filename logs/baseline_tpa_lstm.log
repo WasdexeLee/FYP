@@ -1,0 +1,152 @@
+2026-02-11 16:32:56,347 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-11 16:32:56,354 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-11 17:40:37,186 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-11 17:40:37,187 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 02:41:02,019 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 02:41:02,025 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 03:27:55,456 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 03:27:55,464 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 03:34:43,327 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 03:34:43,353 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 03:37:27,179 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 03:37:27,180 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 03:44:14,726 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 03:44:14,745 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 03:46:51,807 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 03:46:51,811 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 03:48:45,474 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 03:48:45,492 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 03:51:22,324 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 03:51:22,325 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 03:54:15,586 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 03:54:15,612 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 03:57:14,888 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 03:57:14,890 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 03:59:12,605 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 03:59:12,626 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 04:05:04,964 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 04:05:04,965 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 04:07:22,711 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 04:07:22,732 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 04:12:03,582 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 04:12:03,583 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 04:16:12,482 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 04:16:12,499 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 04:19:28,687 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 04:19:28,688 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 04:26:03,634 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 04:26:03,652 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 04:28:44,482 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 04:28:44,483 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 04:29:59,195 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 04:29:59,216 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 04:32:43,712 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 04:32:43,713 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 04:35:04,949 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 04:35:04,968 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 04:37:50,314 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 04:37:50,315 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 06:11:44,509 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 06:11:44,515 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 06:12:52,047 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 06:12:52,048 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 06:46:10,327 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 06:46:10,335 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 06:47:10,985 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 06:47:10,985 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 06:56:35,202 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 06:56:35,208 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 06:57:34,671 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 06:57:34,671 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:04:44,703 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:04:44,710 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 07:05:48,526 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 07:05:48,527 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:06:33,263 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:06:33,271 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 07:07:34,190 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 07:07:34,190 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:07:59,407 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:07:59,414 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 07:08:58,822 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 07:08:58,822 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:13:30,767 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:13:30,773 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 07:14:29,946 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 07:14:29,947 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:15:13,805 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:15:13,812 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 07:16:19,244 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 07:16:19,245 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:16:46,012 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:16:46,022 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 1 epochs
+2026-02-12 07:17:49,973 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 07:17:49,974 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:21:29,608 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:21:29,614 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 07:33:32,422 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 07:33:32,422 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 07:36:43,561 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:36:43,567 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 07:43:16,439 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 07:43:16,446 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 14:04:00,280 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 14:04:00,286 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 14:04:38,114 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 14:04:38,121 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 14:12:56,506 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 14:12:56,513 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 14:13:22,901 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 14:13:22,909 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 14:30:11,534 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 14:30:11,534 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 14:32:11,666 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 14:32:11,666 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 14:36:17,738 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 14:36:17,744 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 14:36:34,065 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 14:36:34,075 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 14:52:44,995 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 14:52:44,996 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 15:06:26,265 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 15:06:26,271 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 15:26:19,871 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 15:26:19,873 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 15:29:51,436 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 15:29:51,443 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 16:20:50,044 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 16:20:50,046 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 17:04:28,158 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 17:04:28,159 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM Evaluating model
+2026-02-12 19:30:49,910 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-12 19:30:49,917 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-12 20:01:50,416 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-12 20:01:50,416 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-13 03:22:03,726 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-13 03:22:03,732 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-13 04:02:29,690 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-13 04:02:29,691 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-16 11:36:49,016 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-16 11:36:49,017 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 04:29:17,077 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-17 04:29:17,084 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-17 04:38:25,484 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-17 04:38:25,484 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 04:40:59,521 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-17 04:40:59,527 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-17 04:52:33,336 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-17 04:52:33,336 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 05:00:04,723 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-17 05:00:04,729 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-17 05:11:34,263 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-17 05:11:34,263 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 17:12:25,007 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-17 17:12:25,014 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 17:14:48,155 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-17 17:14:48,156 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-17 17:15:12,248 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-17 17:15:12,249 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model
+2026-02-21 17:17:40,126 - models.baseline_tpa_lstm - INFO - ETF TPA-LSTM model built successfully
+2026-02-21 17:17:40,135 - models.baseline_tpa_lstm - INFO - Starting training Baseline TPA-LSTM for 100 epochs
+2026-02-21 17:24:55,434 - models.baseline_tpa_lstm - INFO - Baseline TPA-LSTM training completed
+2026-02-21 17:24:55,434 - models.baseline_tpa_lstm - INFO - Baseline LSTM Evaluating model

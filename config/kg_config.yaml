@@ -1,0 +1,187 @@
+# =============================================================================
+# Configuration Parameters For NLP Pipeline
+# =============================================================================
+# This configuration file defines hyperparameters, model settings, and storage
+# paths for the named entity recognition and relation extraction components
+# of the knowledge graph construction pipeline.
+
+# =============================================================================
+# Named Entity Recognition Configuration
+# =============================================================================
+ner_param: 
+  # Enable inference mode to process unseen data instead of training
+  inference: true
+  # Apply normalization injection during entity resolution
+  inject_norm: true
+  # Specify the primary normalization source file for entity mapping
+  inject_file: "senti"
+  # Alternative normalization source reserved for testing
+  # inject_file: "holdings"
+
+  # Select the medium spaCy model to balance processing speed and accuracy
+  model_name: "en_core_web_md"
+  # Optimize memory consumption while maintaining processing throughput
+  batch_size: 128
+  # Limit parallel workers to prevent system resource exhaustion
+  n_process: 16
+  # Align vector size with the predefined embedding dimensions of the model
+  vector_dim: 300
+
+  # Set strict matching threshold to minimize false positive entity links
+  pri_fuzzy_thres: 80
+  # Allow lenient matching to capture partially normalized or misspelled names
+  sec_fuzzy_thres: 60
+
+  # Process the complete dataset by default for production runs
+  to_process: -1
+  # Define batch size to balance memory consumption and disk input output
+  to_parse_batch: 5000
+  # Track processing state to safely resume interrupted pipeline execution
+  curr_batch: 0
+
+  # Restrict extraction to domain relevant entity categories
+  ner_labels:
+    - "ORG"
+    - "PERSON"
+    - "GPE"
+    - "PRODUCT"
+
+  # Remove linguistic analysis components to maximize inference speed
+  disabled_pipes:
+    - "tagger"
+    - "parser"
+    - "attribute_ruler"
+    - "textcat"
+    - "lemmatizer"
+
+  # Retain only essential components required for text normalization
+  norm_d_pipes:
+    - "tok2vec"
+    - "ner"
+
+  # Filter out common corporate suffixes and stop words to standardize names
+  excluded_terms:
+    - "inc"
+    - "incorporated"
+    - "corp"
+    - "corporation"
+    - "co"
+    - "company"
+    - "llc"
+    - "ltd"
+    - "limited"
+    - "plc"
+    - "holdings"
+    - "group"
+    - "industries"
+    - "international"
+    - "corporated"
+    - "inc."
+    - "corp."
+    - "co."
+    - "l.l.c."
+    - "l.p."
+    - "limited partnership"
+    - "n.a."
+    - "national association"
+    - "the"
+    - "and"
+    - "for"
+    - "are"
+    - "but"
+    - "not"
+    - "you"
+    - "all"
+
+
+# =============================================================================
+# Relation Extraction Configuration
+# =============================================================================
+re_param:
+  # Enable inference mode for relation prediction on new documents
+  inference: true
+
+  # Provide sufficient training cycles for model convergence
+  epochs: 100
+  # Match hardware constraints while maintaining gradient stability
+  batch_size: 64
+  # Use a conservative rate to ensure stable loss reduction
+  learning_rate: 2e-4
+  # Select standard loss function for mutually exclusive class prediction
+  loss: "sparse_categorical_crossentropy"
+  # Track validation performance to select optimal model checkpoints
+  monitor: "val_accuracy"
+  # Truncate input sequences to fit transformer attention limits
+  max_length: 128
+  # Leverage domain specific pretraining for financial text understanding
+  model_name: "ProsusAI/finbert"
+  # Apply mild regularization to prevent overfitting on limited training data
+  dropout_rate: 0.1
+  # Define output layer size based on the target relation schema
+  num_labels: 35
+
+  # Identify the exact training checkpoint with peak validation metrics
+  model_best_time: "2026-04-07_045519"
+
+  # Process the complete dataset by default for production runs
+  to_process: -1
+  # Define batch size to balance memory consumption and disk input output
+  to_parse_batch: 5000
+  # Track processing state to safely resume interrupted pipeline execution
+  curr_batch: 0
+
+# =============================================================================
+# Data Storage And Path Configuration
+# =============================================================================
+storage:
+  # Base directory for raw knowledge base files
+  kb_dir: "data/raw/kb"
+
+  # Raw entity dump sourced from external knowledge databases
+  wikidata_entity_path: "data/raw/kb/entity.jsonl"
+
+  # Cached entity mapping results to avoid redundant computation
+  kb_ent_cache_path: "data/raw/kb/kb_ent_cache.jsonl"
+  # Cached alias resolution results to improve lookup performance
+  kb_alias_cache_path: "data/raw/kb/kb_alias_cache.jsonl"
+
+  # Training dataset used for relation extraction model optimization
+  rel_train_data_path: "data/raw/kg/rel_train.jsonl"
+
+  # Historical news corpus providing contextual financial data
+  kg_news_data_path: "data/raw/news/2010-2016.jsonl"
+  # Raw labeled data used for entity recognition training
+  ner_data_path: "data/raw/kg/ner.jsonl"
+  # Raw labeled data used for relation extraction training
+  re_data_path: "data/raw/kg/re.jsonl"
+  # Processed entity relation triplets ready for graph ingestion
+  ent_rel_tri_data_path: "data/processed/kg/ent_rel_tri.jsonl"
+
+  # Input data stream for production inference pipeline
+  news_infer_data_path: "data/raw/financial_news.jsonl"
+  # Temporary storage for named entity recognition inference results
+  ner_infer_data_path: "data/raw/kg/ner_inference.jsonl"
+  # Temporary storage for relation extraction inference results
+  re_infer_data_path: "data/raw/kg/re_inference.jsonl"
+  # Final inferred triplets generated during production inference
+  ent_rel_tri_infer_data_path: "data/processed/kg/ent_rel_tri_inference.jsonl"
+
+  # Directory for saving trained relation extraction model weights
+  re_bert_dir: "models/re_bert"
+
+  # Deprecated sentiment output path retained for backward compatibility
+  # sentiment_path: "data/processed/sent_features/sentiment.jsonl"
+  # Current sentiment feature storage path
+  sentiment_path: "data/processed/sent_features/new.jsonl"
+  # Processed and aggregated sentiment data for downstream analysis
+  sentiment_pro_path: "data/final/sent_features/prop_senti.jsonl"
+
+  # Intermediate directory for holding company data processing
+  holdings_dir: "data/processed/holdings"
+  # Final consolidated holdings registry for production use
+  holdings_pro_path: "data/final/holdings/holdings.jsonl"
+  # Directory for finalized holding company exports
+  holdings_fin_dir: "data/final/holdings"
+
+  # Base directory for application execution and training logs
+  logs_dir: "logs"

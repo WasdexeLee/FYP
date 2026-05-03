@@ -1,0 +1,56 @@
+# =============================================================================
+# Graph Initialization Parameters
+# =============================================================================
+graph:
+  # Establishes a neutral baseline prior to sentiment propagation
+  senti_default: 0.0
+  # Defines the lower boundary for normalized sentiment values
+  senti_min: -1.0
+  # Defines the upper boundary for normalized sentiment values
+  senti_max: 1.0
+
+# =============================================================================
+# Propagation Algorithm Configuration
+# =============================================================================
+propagation:
+  method: "page_rank"           
+  # method: "hybrid"       
+
+  page_rank:
+    # Balances neighboring node influence against random restart probability
+    damping: 0.72
+    # Prevents infinite execution loops during convergence checks
+    max_iter: 2000
+    # Specifies the convergence threshold for iterative value stabilization
+    tol: 1e-6
+
+  hybrid:
+    # Determines the number of alternating propagation and normalization cycles
+    num_rounds: 5
+    # Enforces value constraints to maintain consistency with defined boundaries
+    normalize_output: true        
+
+# =============================================================================
+# Storage Paths And Configuration
+# =============================================================================
+storage:
+  # Specifies the primary source for established relationship triples
+  tri_path: "data/final/kg/tri.jsonl"
+  # Specifies the secondary source for model-inferred relationship triples
+  tri_infer_path: "data/final/kg/tri_inference.jsonl"
+  
+  # prop_senti_path: "data/final/sent_features/prop_senti.jsonl"
+  # Points to the updated input file containing precomputed sentiment features
+  prop_senti_path: "data/final/sent_features/new.jsonl"
+
+  # Provides the reference dataset for entity ownership and financial structures
+  holdings_path: "data/final/holdings/holdings.jsonl"
+
+  # Designates the output destination for page rank algorithm results
+  output_page_rank_path: "data/final/sent_features/sentiment_pr.jsonl"
+  # output_hybrid_path: "data/final/sent_features/sentiment_hyb.jsonl"
+  # Designates the output destination for hybrid algorithm results
+  output_hybrid_path: "data/final/sent_features/sentiment_hyb_5.jsonl"
+
+  # Directs runtime execution and diagnostic messages to a dedicated directory
+  logs_dir: "logs"
